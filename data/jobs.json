@@ -143,6 +143,17 @@
     "apply_url": "https://recruiting.ultipro.com/BAN1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=b8b4b65b-6d5f-4876-8d4e-096afe0f0462"
   },
   {
+    "company": "Wealthsimple Technologies",
+    "title": "Senior Software Developer, Agentic Acceleration",
+    "location": "Remote (Canada)",
+    "country": "CA",
+    "salary": "CAD 154,400–193,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-30T19:41:15Z",
+    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/e9261541-3693-42f6-a3cf-8c6ce0317f0b/application"
+  },
+  {
     "company": "IXL Learning",
     "title": "IXL Associate Product Manager",
     "location": "San Mateo, CA, United States",
@@ -209,17 +220,6 @@
     "apply_url": "https://eaiti.applytojob.com/apply/jobs/details/9fZhMKFkIW"
   },
   {
-    "company": "Scale AI",
-    "title": "Software Engineer (Public Sector, New Grad)",
-    "location": "San Francisco, United States",
-    "country": "US",
-    "salary": "USD 124,000–162,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-02T00:19:17Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/NVvUnD/jobs/software-engineer-public-sector-new-grad_san-francisco_igquo75o"
-  },
-  {
     "company": "Cheiron",
     "title": "Associate Product Manager, Technical (Los Altos)",
     "location": "Los Altos",
@@ -229,17 +229,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-09-16T04:22:47Z",
     "apply_url": "https://jobs.ashbyhq.com/Cheiron/a8514f9b-17d9-40a0-8674-a07543bb86d0/application"
-  },
-  {
-    "company": "Applied Intuition",
-    "title": "Cybersecurity Software Engineer - New Grad (2027)",
-    "location": "Sunnyvale",
-    "country": "US",
-    "salary": "USD 130,000–158,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-09-02T18:46:50Z",
-    "apply_url": "https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e/application"
   },
   {
     "company": "IXL Learning",
@@ -284,6 +273,28 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-06-08T23:21:54Z",
     "apply_url": "https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d/application"
+  },
+  {
+    "company": "Unissant",
+    "title": "AI Data Scientist",
+    "location": "Ashburn, VA, USA, 20148",
+    "country": "US",
+    "salary": "USD 114,000–189,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-04-28T00:00:00Z",
+    "apply_url": "https://unissant.applicantpro.com/jobs/4070014"
+  },
+  {
+    "company": "Safestore",
+    "title": "Junior Data Science Analyst",
+    "location": "Borehamwood",
+    "country": "GB",
+    "salary": "GBP ≤35,000",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": null,
+    "apply_url": "https://jobs.safestore.co.uk/en/postings/017ca4b6-3c7e-4c38-8539-b983429c5a42"
   },
   {
     "company": "Samsara",
@@ -748,6 +759,17 @@
     "apply_url": "https://careers.optimapartners.co.uk/jobs/8871385-senior-lead-health-data-scientist-statistical-genetics"
   },
   {
+    "company": "CACI Ltd",
+    "title": "Junior Software Architect",
+    "location": "Bristol, England, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-11T01:00:00Z",
+    "apply_url": "https://jobs.dayforcehcm.com/en-GB/caciltd/CANDIDATEPORTAL/jobs/3347/apply"
+  },
+  {
     "company": "Vortexa",
     "title": "Graduate Energy Market Analyst - September 2027 Start",
     "location": "London, United Kingdom",
@@ -1001,17 +1023,6 @@
     "apply_url": "https://muellerwaterproducts.wd5.myworkdayjobs.com/mueller/job/Chattanooga-TN/Associate-Product-Manager_R6951"
   },
   {
-    "company": "Applied Materials",
-    "title": "Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)",
-    "location": "Santa Clara, CA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-04T00:00:00Z",
-    "apply_url": "https://appliedmaterials.eightfold.ai/careers/job/790319899437"
-  },
-  {
     "company": "Toyota Connected Europe",
     "title": "GA4 Product Analyst",
     "location": "London",
@@ -1089,28 +1100,6 @@
     "apply_url": "https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-CA---San-Diego-Bldg-AB/Associate-Global-Product-Manager--Acute-Dispensing_R-558001-1"
   },
   {
-    "company": "NVIDIA",
-    "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
-    "location": "US, CA, Santa Clara | US, Remote",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-30T00:00:00Z",
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
-  },
-  {
-    "company": "NVIDIA Corporation",
-    "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
-    "location": "Santa Clara, CA, US; US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-30T00:00:00Z",
-    "apply_url": "https://nvidia.eightfold.ai/careers/job/893399034628"
-  },
-  {
     "company": "EDC Engineering Design Consultants LTD.",
     "title": "Graduate Electrical Engineer",
     "location": "Dublin, Ireland",
@@ -1144,37 +1133,15 @@
     "apply_url": "https://oxfordbiotherapeutics.bamboohr.com/careers/93"
   },
   {
-    "company": "NVIDIA",
-    "title": "Software Engineer, DL Kernel Libraries - New College Grad 2027",
-    "location": "US, CA, Santa Clara",
-    "country": "US",
+    "company": "Experian",
+    "title": "Software Developer in Test (SDET)",
+    "location": "Nottingham, gb",
+    "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-26T00:00:00Z",
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337"
-  },
-  {
-    "company": "NVIDIA Corporation",
-    "title": "Software Engineer, DL Kernel Libraries - New College Grad 2027",
-    "location": "Santa Clara, CA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-11-25T00:00:00Z",
-    "apply_url": "https://nvidia.eightfold.ai/careers/job/893398107718"
-  },
-  {
-    "company": "NVIDIA Corporation",
-    "title": "Software Engineer, Hardware Tools and Methodology - New College Grad 2026",
-    "location": "Santa Clara, CA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-11-25T00:00:00Z",
-    "apply_url": "https://nvidia.eightfold.ai/careers/job/893395241786"
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-25T10:13:58Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Experian/744000163645044-software-developer-in-test-sdet-?oga=true"
   },
   {
     "company": "Stryker",
@@ -1386,17 +1353,6 @@
     "apply_url": "https://jobs.ashbyhq.com/relay/d643918b-54e7-4ece-bea7-23080c65855b/application"
   },
   {
-    "company": "StubHub",
-    "title": "Software Engineer I (New Grad) - Consumer Experience",
-    "location": "New York, New York, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-05T17:56:06Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101"
-  },
-  {
     "company": "Vodafone",
     "title": "Lead Data Scientist",
     "location": "London, England, GB",
@@ -1419,6 +1375,50 @@
     "apply_url": "https://relx.wd3.myworkdayjobs.com/risksolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836"
   },
   {
+    "company": "OSEDEA",
+    "title": "Senior Software Developer, DevOps & Infrastructure",
+    "location": "Montreal (EN)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-01T18:45:22Z",
+    "apply_url": "https://jobs.lever.co/osedea/369df2f5-a168-445e-aff5-e1c42d074a4f/apply"
+  },
+  {
+    "company": "OSEDEA",
+    "title": "Senior Software Developer",
+    "location": "Montréal (FR)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-01T18:44:04Z",
+    "apply_url": "https://jobs.lever.co/osedea/51a73f77-98f0-498f-bce0-9a9521422233/apply"
+  },
+  {
+    "company": "OSEDEA",
+    "title": "Lead Software Developer",
+    "location": "Montreal (EN)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-01T18:43:27Z",
+    "apply_url": "https://jobs.lever.co/osedea/ee019137-0877-444a-9531-832f859e49ec/apply"
+  },
+  {
+    "company": "Tempo",
+    "title": "Staff Software Developer",
+    "location": "Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-28T22:56:04Z",
+    "apply_url": "https://jobs.ashbyhq.com/tempo-io/03484eb6-f492-4114-9e37-6fa93372b173/application"
+  },
+  {
     "company": "Liberis Ltd",
     "title": "Junior Data Scientist",
     "location": "London, England, United Kingdom",
@@ -1430,17 +1430,6 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/jVcMpo/jobs/junior-data-scientist_london"
   },
   {
-    "company": "Palantir Technologies",
-    "title": "Forward Deployed Software Engineer, New Grad - Warp Speed",
-    "location": "New York, NY",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-10-22T21:34:28Z",
-    "apply_url": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7/apply"
-  },
-  {
     "company": "Cambridge Consultants",
     "title": "Graduate Technology Strategy Analyst, Physical Sciences / Engineering (2027 start)",
     "location": "United Kingdom",
@@ -1450,17 +1439,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-22T17:09:35Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5014008101"
-  },
-  {
-    "company": "Palantir Technologies",
-    "title": "Software Engineer, New Grad - Query Engines",
-    "location": "New York, NY",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-19T23:45:22Z",
-    "apply_url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply"
   },
   {
     "company": "Prolific Academic Ltd",
@@ -1584,6 +1562,17 @@
     "apply_url": "https://ekkf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/9430"
   },
   {
+    "company": "FSP Consulting Services Limited",
+    "title": "Graduate Software Developer",
+    "location": "Glasgow or Reading, Berkshire, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-05T00:00:00Z",
+    "apply_url": "https://fsp.bamboohr.com/careers/322"
+  },
+  {
     "company": "Cambridge Consultants",
     "title": "Graduate Software Test Engineer (2027 start)",
     "location": "United Kingdom",
@@ -1596,14 +1585,14 @@
   },
   {
     "company": "Cambridge Consultants",
-    "title": "Graduate Electronics & Software Engineer (2027 start)",
+    "title": "Graduate Cloud Software Engineer (2027 start)",
     "location": "United Kingdom",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-10-01T13:42:11Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908205101"
+    "posted_at": "2026-10-01T13:54:06Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908202101"
   },
   {
     "company": "Alphatec Spine",
@@ -1650,15 +1639,15 @@
     "apply_url": "https://qualcomm.eightfold.ai/careers/job/446718120116"
   },
   {
-    "company": "SeatGeek",
-    "title": "Software Engineer - New Grad",
-    "location": "New York, New York",
-    "country": "US",
+    "company": "Options Technology",
+    "title": "C++ Software Developer",
+    "location": "Cambridge",
+    "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-23T20:43:35Z",
-    "apply_url": "https://seatgeek.com/jobs/8227548?gh_jid=8227548"
+    "workplace_type": "onsite",
+    "posted_at": "2026-09-22T13:27:44Z",
+    "apply_url": "https://jobs.ashbyhq.com/options-it/74e9993d-65d5-402e-81e2-f2bd94fb4af0/application"
   },
   {
     "company": "Qualcomm",
@@ -1771,6 +1760,17 @@
     "apply_url": "https://job-boards.greenhouse.io/fosphamarketing/jobs/8143897"
   },
   {
+    "company": "WeTravel",
+    "title": "Senior Software Engineer, Developer Experience (Platform Team)",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-08-18T07:20:54Z",
+    "apply_url": "https://jobs.ashbyhq.com/wetravel/da929e4f-e4ab-411a-bb83-5d7cf45748db/application"
+  },
+  {
     "company": "Tripledot Studios",
     "title": "Data Scientist",
     "location": "London",
@@ -1837,17 +1837,6 @@
     "apply_url": "https://jobs.lever.co/theodo/955c9cf4-a8eb-4df6-a5bc-1081a9ea5449/apply"
   },
   {
-    "company": "Palantir Technologies",
-    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
-    "location": "Chicago, IL",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-06-29T14:44:20Z",
-    "apply_url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40/apply"
-  },
-  {
     "company": "OSEDEA",
     "title": "Senior Product Designer",
     "location": "Montreal (EN)",
@@ -1857,6 +1846,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-05-12T14:49:43Z",
     "apply_url": "https://jobs.lever.co/osedea/b6c554bb-e73d-4140-bfda-4a313a2ebe1f/apply"
+  },
+  {
+    "company": "Lanubia Consulting",
+    "title": "Data Scientist",
+    "location": "Blaricum, Noord-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2022-04-02T00:00:00Z",
+    "apply_url": "https://lanubiaconsult.bamboohr.com/careers/35"
   },
   {
     "company": "Swisslog UK Ltd",
@@ -1879,6 +1879,17 @@
     "workplace_type": "onsite",
     "posted_at": "2019-10-02T15:08:36Z",
     "apply_url": "https://jobs.smartrecruiters.com/UniversityOfTheWestOfEngland/743999696440528-machine-learning-data-scientist-ktp-associate-?oga=true"
+  },
+  {
+    "company": "New Route Recruitment Limited",
+    "title": "Senior Front-end Developer / Software Engineer",
+    "location": "Uxbridge, gb",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "onsite",
+    "posted_at": "2018-10-23T21:47:35Z",
+    "apply_url": "https://jobs.smartrecruiters.com/NewRouteRecruitmentLimited/743999678352607-senior-front-end-developer-software-engineer?oga=true"
   },
   {
     "company": "Arthrex, Inc.",
@@ -1967,6 +1978,28 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://cefetragroup.recruitee.com/o/market-analyst-biofuels/c/new"
+  },
+  {
+    "company": "City Football Group Limited",
+    "title": "Graduate Software Engineer",
+    "location": "Manchester, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.cityfootballgroup.com/job/Manchester-Graduate-Software-Engineer/1459354133/"
+  },
+  {
+    "company": "City Football Group Limited",
+    "title": "Senior Data Scientist",
+    "location": "Manchester, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.cityfootballgroup.com/job/Manchester-Senior-Data-Scientist/1464234933/"
   },
   {
     "company": "Delta Capita",
@@ -2165,38 +2198,5 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://lifeattiktok.com/search/7663036952090347829"
-  },
-  {
-    "company": "TikTok",
-    "title": "Backend Software Engineer Graduate (Feed Safety) - 2027 Start",
-    "location": "Seattle, Washington, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://lifeattiktok.com/search/7663028952600807733"
-  },
-  {
-    "company": "TikTok",
-    "title": "Backend Software Engineer Graduate (Risk & Response) - 2027 Start",
-    "location": "Seattle, Washington, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://lifeattiktok.com/search/7663032057264244997"
-  },
-  {
-    "company": "TikTok",
-    "title": "Data Analyst Graduate (Supply Chain and Logistics- Fulfillment Centers Operations) - 2027 Start",
-    "location": "Fontana, California, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://lifeattiktok.com/search/7675510156642142469"
   }
 ]
