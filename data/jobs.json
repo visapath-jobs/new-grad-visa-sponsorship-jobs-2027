@@ -22,6 +22,17 @@
     "apply_url": "https://jobs.ashbyhq.com/fal-ai/acdc7a13-1b96-4b7c-9764-22b3c14e5014/application"
   },
   {
+    "company": "Visby Medical",
+    "title": "Associate Product Marketing Manager",
+    "location": "San Jose, CA",
+    "country": "US",
+    "salary": "USD 95,000–105,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-14T20:28:01Z",
+    "apply_url": "https://jobs.lever.co/visby/1716d901-443e-4670-844c-c8caf3ca5ffb/apply"
+  },
+  {
     "company": "AppFolio Inc",
     "title": "Staff Business Systems Analyst, Procure to Pay",
     "location": "Office Hub - Santa Barbara; Office Hub - Dallas, TX; Remote Hub - Denver, CO; Office Hub - San Diego, CA; Remote Hub - Chicago, IL; Remote Hub - San Francisco, CA",
@@ -99,6 +110,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/0dpGPVk/jobs/junior-business-scientist-data-science-and-marketing-effectiveness_new-york"
   },
   {
+    "company": "Omada Health",
+    "title": "Associate Product Manager (Data Governance)",
+    "location": "United States",
+    "country": "US",
+    "salary": "USD 104,000–149,500/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-03T00:18:29Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/wletUh/jobs/associate-product-manager-data-governance_us_dsqxxddj"
+  },
+  {
     "company": "Beamery",
     "title": "Data Scientist",
     "location": "London, UK",
@@ -110,15 +132,26 @@
     "apply_url": "https://jobs.ashbyhq.com/beamery/5ce07b84-9eff-40a1-98c9-19bec35dd95e/application"
   },
   {
-    "company": "Auxilium Health",
-    "title": "Junior Graphic Designer",
-    "location": "Oshawa, ON, Canada",
-    "country": "CA",
-    "salary": "CAD 45,000/year",
+    "company": "Banner Engineering",
+    "title": "Associate Global Product Manager",
+    "location": "Operations, Plymouth, MN, United States",
+    "country": "US",
+    "salary": "USD 90,956–128,324",
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-01T19:50:44Z",
+    "apply_url": "https://recruiting.ultipro.com/BAN1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=b8b4b65b-6d5f-4876-8d4e-096afe0f0462"
+  },
+  {
+    "company": "IXL Learning",
+    "title": "IXL Associate Product Manager",
+    "location": "San Mateo, CA, United States",
+    "country": "US",
+    "salary": "USD 105,000–140,000/year",
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-11-30T00:00:00Z",
-    "apply_url": "https://auxhealth.applytojob.com/apply/jobs/details/KYy05iQVBI"
+    "posted_at": "2026-11-27T00:08:20Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/YOZOZ7/jobs/ixl-associate-product-manager_san-mateo-ca_kiwbrxhw"
   },
   {
     "company": "Wealthsimple Technologies",
@@ -132,17 +165,6 @@
     "apply_url": "https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892/application"
   },
   {
-    "company": "ARxIUM INC",
-    "title": "Junior Mechanical Designer",
-    "location": "Winnipeg, MB, Canada",
-    "country": "CA",
-    "salary": "CAD 55,000–65,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-10T00:00:00Z",
-    "apply_url": "https://arxium.applytojob.com/apply/jobs/details/eZWVGDjyOV"
-  },
-  {
     "company": "OpenArt AI",
     "title": "Senior Product Designer — Workspace & Collaboration",
     "location": "San Carlos, California, USA",
@@ -154,28 +176,6 @@
     "apply_url": "https://jobs.ashbyhq.com/openart/ad6bb69e-9dbd-4489-b62f-5c05a0faa063/application"
   },
   {
-    "company": "OpenArt AI",
-    "title": "Senior Product Designer — Growth",
-    "location": "San Carlos, California, USA",
-    "country": "US",
-    "salary": "USD 200,000–350,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-11-02T20:29:40Z",
-    "apply_url": "https://jobs.ashbyhq.com/openart/e4fb6d12-c3ba-44ca-ab25-a39ae5fd8d04/application"
-  },
-  {
-    "company": "fispan",
-    "title": "Product (UX/UI) Designer",
-    "location": "Vancouver, British Columbia, Canada",
-    "country": "CA",
-    "salary": "$96,000 - $107,000",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-27T00:00:00Z",
-    "apply_url": "https://fispan.bamboohr.com/careers/480"
-  },
-  {
     "company": "IXL Learning",
     "title": "Software Engineer (New Graduate)",
     "location": "San Mateo, CA, United States",
@@ -185,6 +185,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-13T00:08:04Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/YOZOZ7/jobs/software-engineer-new-graduate_san-mateo-ca_odus7qls"
+  },
+  {
+    "company": "IXL Learning",
+    "title": "Associate Product Manager (New Graduate)",
+    "location": "San Mateo, CA, United States",
+    "country": "US",
+    "salary": "USD 95,000–120,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-13T00:08:03Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/YOZOZ7/jobs/associate-product-manager-new-graduate_san-mateo-ca_zkiifqez"
   },
   {
     "company": "EAi Technologies",
@@ -209,6 +220,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/NVvUnD/jobs/software-engineer-public-sector-new-grad_san-francisco_igquo75o"
   },
   {
+    "company": "Cheiron",
+    "title": "Associate Product Manager, Technical (Los Altos)",
+    "location": "Los Altos",
+    "country": "US",
+    "salary": "USD 100,000–200,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-09-16T04:22:47Z",
+    "apply_url": "https://jobs.ashbyhq.com/Cheiron/a8514f9b-17d9-40a0-8674-a07543bb86d0/application"
+  },
+  {
     "company": "Applied Intuition",
     "title": "Cybersecurity Software Engineer - New Grad (2027)",
     "location": "Sunnyvale",
@@ -218,6 +240,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-09-02T18:46:50Z",
     "apply_url": "https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e/application"
+  },
+  {
+    "company": "IXL Learning",
+    "title": "Associate Product Manager (Rosetta Stone)",
+    "location": "San Mateo, CA, United States",
+    "country": "US",
+    "salary": "USD 105,000–140,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-08-29T00:06:05Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/YOZOZ7/jobs/associate-product-manager-rosetta-stone_san-mateo-ca_dykig4bc"
   },
   {
     "company": "Applied Intuition",
@@ -251,6 +284,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-06-08T23:21:54Z",
     "apply_url": "https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d/application"
+  },
+  {
+    "company": "Samsara",
+    "title": "Associate Product Manager",
+    "location": "San Francisco",
+    "country": "US",
+    "salary": "USD 81,000–137,000",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": null,
+    "apply_url": "https://samsara.pinpointhq.com/en/postings/33be90c9-b316-43de-9037-c5b3897bc45a"
   },
   {
     "company": "VulcanForms",
@@ -682,6 +726,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/zoe2sY/jobs/graduate-energy-market-analyst-september-2027-start_london_plwdcz4y"
   },
   {
+    "company": "Becton, Dickinson and Company",
+    "title": "Associate Product Manager SaaS, Acute Dispensing",
+    "location": "USA CA - San Diego Bldg A&B",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-11T00:00:00Z",
+    "apply_url": "https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-CA---San-Diego-Bldg-AB/Associate-Global-Product-Manager--Acute-Dispensing_R-558765-1"
+  },
+  {
     "company": "InfoSum",
     "title": "Security Analyst (onsite x2 weekly in Basingstoke)",
     "location": "Basingstoke",
@@ -693,6 +748,17 @@
     "apply_url": "https://www.infosum.com/company/careers?gh_jid=8970348002#OPEN"
   },
   {
+    "company": "Kwalee",
+    "title": "Associate Product Marketing Manager",
+    "location": "Leamington Spa, England",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-10T09:25:12Z",
+    "apply_url": "https://jobs.eu.lever.co/kwalee/f82367ea-8f65-4792-89ea-ca4e2973574e/apply"
+  },
+  {
     "company": "KNDS Defence UK Limited",
     "title": "SUPPLY CHAIN ANALYST",
     "location": "Stockport",
@@ -702,6 +768,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-10T08:55:55Z",
     "apply_url": "https://kndsuk.teamtailor.com/jobs/8865356-supply-chain-analyst"
+  },
+  {
+    "company": "Navitus Health Solutions, LLC",
+    "title": "Associate Product Manager",
+    "location": "UNAVAILABLE, UNAVAILABLE, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-10T05:00:00Z",
+    "apply_url": "https://careers-navitus.icims.com/jobs/7652/associate-product-manager/job?in_iframe=1"
   },
   {
     "company": "Neara",
@@ -748,6 +825,17 @@
     "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194207"
   },
   {
+    "company": "SPS Commerce",
+    "title": "Associate Product Manager",
+    "location": "US AR Rogers Office",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-10T00:00:00Z",
+    "apply_url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-AR-Rogers-Office/Associate-Product-Manager_R-001618"
+  },
+  {
     "company": "University of Waterloo",
     "title": "Graduate Research Assistant - Data Analyst",
     "location": "Waterloo, Ontario, Canada",
@@ -770,6 +858,17 @@
     "apply_url": "https://procentia.teamtailor.com/jobs/8863314-senior-business-analyst"
   },
   {
+    "company": "Lactalis American Group Inc",
+    "title": "FSQ Product Associate Manager",
+    "location": "Maple Grove, MN, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-09T15:48:27Z",
+    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4563013"
+  },
+  {
     "company": "Veramed",
     "title": "Statistician I - Graduate Entry UK",
     "location": "Manchester; Swansea; Twickenham",
@@ -779,6 +878,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T11:04:31Z",
     "apply_url": "https://veramed.com/job-detail?gh_jid=5048710101"
+  },
+  {
+    "company": "Bank of America",
+    "title": "Treasury Product Associate - Supply Chain Finance Program Manager",
+    "location": "New York | Charlotte",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-09T00:00:00Z",
+    "apply_url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Treasury-Product-Associate---Supply-Chain-Finance-Program-Manager_26045273-1"
   },
   {
     "company": "eClerx",
@@ -801,28 +911,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T00:00:00Z",
     "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000185630"
-  },
-  {
-    "company": "Wolters Kluwer",
-    "title": "Product Intelligence Analyst",
-    "location": "NLD - Alphen Aan Den Rijn | DEU - Huerth | BEL - Mechelen | POL - Gdansk | ITA - Milan, Via Bisceglie",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-09T00:00:00Z",
-    "apply_url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Alphen-Aan-Den-Rijn/Product-Intelligence-Analyst_R0061473"
-  },
-  {
-    "company": "Air Canada",
-    "title": "Digital Product Designer",
-    "location": "TORONTO, ONTARIO, CANADA",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-08T23:45:12Z",
-    "apply_url": "https://careers.aircanada.com/ca/en/job/40654"
   },
   {
     "company": "Mediix",
@@ -880,6 +968,28 @@
     "apply_url": "https://4cassociates-4c-associates.teamtailor.com/jobs/8854048-digital-transformation-consulting-analyst"
   },
   {
+    "company": "Leidos",
+    "title": "Junior Software Developer",
+    "location": "Huntsville, AL",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T00:00:00Z",
+    "apply_url": "https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Junior-Software-Developer_R-00193099"
+  },
+  {
+    "company": "Mueller Water Products",
+    "title": "Associate Product Manager",
+    "location": "Chattanooga, TN",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-05T00:00:00Z",
+    "apply_url": "https://muellerwaterproducts.wd5.myworkdayjobs.com/mueller/job/Chattanooga-TN/Associate-Product-Manager_R6951"
+  },
+  {
     "company": "Applied Materials",
     "title": "Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)",
     "location": "Santa Clara, CA, US",
@@ -902,17 +1012,6 @@
     "apply_url": "https://toyotaconnected.teamtailor.com/jobs/8833214-ga4-product-analyst"
   },
   {
-    "company": "Kingfisher",
-    "title": "Junior Product Lead - Hand Tools & Workshop Equipment",
-    "location": "UK-Hampshire-Chandlers Ford",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-02T05:00:00Z",
-    "apply_url": "https://careers-kingfisher2.icims.com/jobs/167626/junior-product-lead---hand-tools-%26-workshop-equipment/job?in_iframe=1"
-  },
-  {
     "company": "Arista Networks",
     "title": "Software Engineer Graduate 2026/2027",
     "location": "Dublin, County Dublin, ie",
@@ -924,17 +1023,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000164814840"
   },
   {
-    "company": "BioMar",
-    "title": "Junior Formulator (Product Control)",
-    "location": "BioMar Australia Wesley Vale",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-01T00:00:00Z",
-    "apply_url": "https://biomarpeople.wd3.myworkdayjobs.com/biomar/job/BioMar-Australia-Wesley-Vale/Junior-Formulator--Product-Control-_R4559-1"
-  },
-  {
     "company": "Booz Allen Hamilton",
     "title": "Data Scientist, Junior",
     "location": "Stafford, VA | Quantico, VA",
@@ -944,6 +1032,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-01T00:00:00Z",
     "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560"
+  },
+  {
+    "company": "Integra LifeSciences",
+    "title": "Associate Manager, Product Trend Analytics & Signal Detection",
+    "location": "US-NJ-Princeton-100-Headquarters",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-01T00:00:00Z",
+    "apply_url": "https://integralife.wd1.myworkdayjobs.com/careers/job/US-NJ-Princeton-100-Headquarters/Associate-Manager--Product-Trend-Analytics---Signal-Detection_JR-6917"
   },
   {
     "company": "TPG Telecom",
@@ -966,6 +1065,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-30T21:17:00Z",
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201525915352_1&source=CC2"
+  },
+  {
+    "company": "Becton, Dickinson and Company",
+    "title": "Associate Global Product Manager, Acute Dispensing",
+    "location": "USA CA - San Diego Bldg A&B",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-30T00:00:00Z",
+    "apply_url": "https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-CA---San-Diego-Bldg-AB/Associate-Global-Product-Manager--Acute-Dispensing_R-558001-1"
   },
   {
     "company": "NVIDIA",
@@ -1034,17 +1144,6 @@
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337"
   },
   {
-    "company": "NVIDIA",
-    "title": "Software Engineer, Hardware Tools and Methodology - New College Grad 2026",
-    "location": "US, CA, Santa Clara",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-26T00:00:00Z",
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659"
-  },
-  {
     "company": "NVIDIA Corporation",
     "title": "Software Engineer, DL Kernel Libraries - New College Grad 2027",
     "location": "Santa Clara, CA, US",
@@ -1067,15 +1166,15 @@
     "apply_url": "https://nvidia.eightfold.ai/careers/job/893395241786"
   },
   {
-    "company": "Mous Products Ltd",
-    "title": "Junior Designer (Physical Products)",
-    "location": "London, United Kingdom",
-    "country": "GB",
+    "company": "Stryker",
+    "title": "Associate Manager, Product Quality",
+    "location": "Cary, Illinois",
+    "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-11-24T15:14:16Z",
-    "apply_url": "https://careers.mous.co/jobs/8790020-junior-designer-physical-products"
+    "posted_at": "2026-11-25T00:00:00Z",
+    "apply_url": "https://stryker.wd1.myworkdayjobs.com/strykercareers/job/Cary-Illinois/Associate-Manager--Product-Quality_R571563"
   },
   {
     "company": "University of Edinburgh",
@@ -1087,6 +1186,28 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-23T00:00:00Z",
     "apply_url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15243"
+  },
+  {
+    "company": "Tiger Analytics Inc.",
+    "title": "Senior Manager / Associate Director - Product Manager",
+    "location": "New York, NY, US | Jersey City, NJ, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-20T16:23:24Z",
+    "apply_url": "https://apply.workable.com/j/2C298639EF"
+  },
+  {
+    "company": "Becton, Dickinson and Company",
+    "title": "Associate Director, Lead Product Manager",
+    "location": "USA CA - Irvine Laguna Canyon",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-20T00:00:00Z",
+    "apply_url": "https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-CA---Irvine-Laguna-Canyon/Associate-Director--Lead-Product-Manager_R-559870"
   },
   {
     "company": "Volkert",
@@ -1120,17 +1241,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-19T13:38:57Z",
     "apply_url": "https://jobs.ashbyhq.com/genomics/e7bdfb22-5f35-4f0b-80f8-1df2a77b5d36/application"
-  },
-  {
-    "company": "KOHO Financial",
-    "title": "Junior Designer",
-    "location": "Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-19T00:11:21Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/cO2KBK/jobs/junior-designer_ca_tgfgshkt"
   },
   {
     "company": "TPG Telecom",
@@ -1287,17 +1397,6 @@
     "apply_url": "https://vodafone.eightfold.ai/careers/job/563018698347975"
   },
   {
-    "company": "Moffatt & Nichol",
-    "title": "Architect, Landscape Architect or Designer – Junior Level",
-    "location": "Oakland, CA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-04T04:26:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201620584357_1&source=CC2"
-  },
-  {
     "company": "LexisNexis® Risk Solutions",
     "title": "Tech Accelerate Graduate Program - Software Engineer I",
     "location": "Alpharetta, GA",
@@ -1318,17 +1417,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-26T00:22:06Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/jVcMpo/jobs/junior-data-scientist_london"
-  },
-  {
-    "company": "Applied Materials",
-    "title": "2027 Software Engineer New College Grad (Bachelor's) - Gloucester, MA",
-    "location": "Gloucester,MA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-23T00:00:00Z",
-    "apply_url": "https://amat.wd1.myworkdayjobs.com/external/job/GloucesterMA/XMLNAME-2027-Software-Engineer-New-College-Grad--Bachelor-s----Gloucester--MA_R2625914"
   },
   {
     "company": "Palantir Technologies",
@@ -1419,17 +1507,6 @@
     "apply_url": "https://careers.uk.leonardo.com/gb/en/job/R0034176"
   },
   {
-    "company": "Wild Cosmetics",
-    "title": "Junior Retail Designer",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-16T13:34:38Z",
-    "apply_url": "https://careers.wearewild.com/jobs/8559507-junior-retail-designer"
-  },
-  {
     "company": "Cambridge Consultants",
     "title": "2027 Graduate Software Engineer - Healthcare (2027 start)",
     "location": "United Kingdom",
@@ -1474,26 +1551,26 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201609419647_1&source=CC2"
   },
   {
-    "company": "Equals Group PLC",
-    "title": "Senior Product Designer",
-    "location": "London, London, City of, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-07T00:00:00Z",
-    "apply_url": "https://equals.bamboohr.com/careers/81"
-  },
-  {
-    "company": "SingleStore",
-    "title": "Software Engineer (Helios, New Grad 2027)",
-    "location": "United States",
+    "company": "Corcept Therapeutics",
+    "title": "Senior Manager/Associate Director, Product Complaints and Investigations",
+    "location": "Redwood City, California, United States",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-10-02T00:20:10Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/bFq0yq/jobs/software-engineer-helios-new-grad-2027_us_d73m3dfr"
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-07T19:23:03Z",
+    "apply_url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6219661004"
+  },
+  {
+    "company": "Samsonite",
+    "title": "Associate Product Manager",
+    "location": "Mansfield, MA, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-10-07T00:00:00Z",
+    "apply_url": "https://ekkf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/9430"
   },
   {
     "company": "Cambridge Consultants",
@@ -1516,6 +1593,28 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-01T13:42:11Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908205101"
+  },
+  {
+    "company": "Alphatec Spine",
+    "title": "Sr. Associate Product Manager, Alignment & Surgical Planning",
+    "location": "Carlsbad, CA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-30T19:52:45Z",
+    "apply_url": "https://apply.workable.com/j/3C94966F8B"
+  },
+  {
+    "company": "Alphatec Spine",
+    "title": "Sr. Associate Product Manager, Mobile Platform",
+    "location": "Carlsbad, CA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-28T16:41:08Z",
+    "apply_url": "https://apply.workable.com/j/C4C7F90E95"
   },
   {
     "company": "Theodo",
@@ -1573,6 +1672,17 @@
     "apply_url": "https://qualcomm.eightfold.ai/careers/job/446717859953"
   },
   {
+    "company": "FFF Enterprises",
+    "title": "Associate Product Manager - Dermatology",
+    "location": "Temecula, CA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-15T03:00:00Z",
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/fffenter/join-our-team/jobs/1734/apply"
+  },
+  {
     "company": "VAST Data",
     "title": "Top Graduate Software Engineer (V-Force - New York)",
     "location": "New York, United States",
@@ -1604,6 +1714,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-09T00:00:00Z",
     "apply_url": "https://friendmts.bamboohr.com/careers/94"
+  },
+  {
+    "company": "Coinbase",
+    "title": "Associate Product Manager Intern",
+    "location": "Hybrid - San Francisco, CA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-08T22:13:14Z",
+    "apply_url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322"
   },
   {
     "company": "LexisNexis® Risk Solutions",
@@ -1661,6 +1782,28 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201592199433_1&source=CC2"
   },
   {
+    "company": "Scopely",
+    "title": "Senior Associate Product Marketing Manager - Monopoly Go!",
+    "location": "Culver City, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-08-03T09:20:10Z",
+    "apply_url": "https://careers.scopely.com/us/en/job/5375411008"
+  },
+  {
+    "company": "Overhead Door",
+    "title": "Associate Product Manager",
+    "location": "Mount Hope, OH, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-07-31T00:00:00Z",
+    "apply_url": "https://hcas.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4761"
+  },
+  {
     "company": "Medpace, Inc.",
     "title": "Clinical Data Coordinator - Entry Level - Biomedical Engineer Degree",
     "location": "United States-OH-Cincinnati",
@@ -1670,6 +1813,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-07-16T15:12:00Z",
     "apply_url": "https://uscareers-medpace.icims.com/jobs/12560/clinical-data-coordinator---entry-level---biomedical-engineer-degree/job?hub=6&in_iframe=1"
+  },
+  {
+    "company": "Theodo",
+    "title": "Associate Product Manager - Technical Delivery",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-07-03T15:12:37Z",
+    "apply_url": "https://jobs.lever.co/theodo/955c9cf4-a8eb-4df6-a5bc-1081a9ea5449/apply"
   },
   {
     "company": "Palantir Technologies",
@@ -1714,6 +1868,39 @@
     "workplace_type": "onsite",
     "posted_at": "2019-10-02T15:08:36Z",
     "apply_url": "https://jobs.smartrecruiters.com/UniversityOfTheWestOfEngland/743999696440528-machine-learning-data-scientist-ktp-associate-?oga=true"
+  },
+  {
+    "company": "Arthrex, Inc.",
+    "title": "Associate Product Manager, Imaging",
+    "location": "Naples, FL, US, 34108",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.arthrex.com/NorthAmerica/job/Naples-Associate-Product-Manager%2C-Imaging-FL-34108/1372879057/"
+  },
+  {
+    "company": "Arthrex, Inc.",
+    "title": "Product Manager, Associate - Arthroplasty",
+    "location": "Naples, FL, US, 34108",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.arthrex.com/NorthAmerica/job/Naples-Product-Manager%2C-Associate-Arthroplasty-FL-34108/1364325557/"
+  },
+  {
+    "company": "Aurora Energy Research",
+    "title": "Associate Product Marketing Manager",
+    "location": "Austin, USA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": null,
+    "apply_url": "https://careers.auroraer.com/en/postings/64dcfdf5-14ab-420a-b95a-9a1519da47f3"
   },
   {
     "company": "ByteDance",
@@ -1793,6 +1980,28 @@
     "apply_url": "https://careersdeltacapita.recruitee.com/o/senior-analyst-etf-operations-platform-transformation/c/new"
   },
   {
+    "company": "Electronic Arts",
+    "title": "Associate Game Product Manager - MTX and Events (Apex Legends)",
+    "location": "Los Angeles - Chatsworth, United States of America",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.ea.com/en_US/careers/JobDetail/Associate-Game-Product-Manager-MTX-and-Events-Apex-Legends/216014"
+  },
+  {
+    "company": "Identity Digital",
+    "title": "Associate Product Manager",
+    "location": "Denver, CO, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply"
+  },
+  {
     "company": "Identity Digital",
     "title": "Software Engineer I (entry level)",
     "location": "Bellevue, WA, US",
@@ -1835,6 +2044,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Entry-Level-Voice-Data-Security-VDS-Engineer/46397"
+  },
+  {
+    "company": "Jacobs",
+    "title": "Junior Software Developer",
+    "location": "Herndon, Virginia, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Junior-Software-Developer/44539"
   },
   {
     "company": "Macintyre Hudson LLP",
@@ -1892,6 +2112,17 @@
     "apply_url": "https://jobs.netapp.com/job/San-Jose-NetApp-Emerging-Talent-Entry-Level-Software-Engineer-%28Systems%29-CA-95128/1451950100/"
   },
   {
+    "company": "Olympus Corporation of the Americas",
+    "title": "Associate Product Manager, Core GI/Dilation",
+    "location": "Center Valley, PA, US, 18034-0610",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.olympusamerica.com/job/Center-Valley-Associate-Product-Manager%2C-Core-GIDilation-PA-18034-0610/1453512600/"
+  },
+  {
     "company": "Optics11",
     "title": "Partial Discharge Data Scientist",
     "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -1901,6 +2132,28 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://optics11.recruitee.com/o/partial-discharge-data-scientist/c/new"
+  },
+  {
+    "company": "Sumitomo Mitsui Banking Corporation",
+    "title": "GTBD Product Manager, Associate",
+    "location": "New York, NY, US, 10172",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.smbcgroup.com/smbc/job/New-York-GTBD-Product-Manager%2C-Associate-NY-10172/1443121100/"
+  },
+  {
+    "company": "The Hershey Company",
+    "title": "Associate Manager, Product Configuration & Costing",
+    "location": "Hershey, PA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.thehersheycompany.com/job/Hershey-Associate-Manager%2C-Product-Configuration-&-Costing-PA-17033/1448923800/"
   },
   {
     "company": "TikTok",
