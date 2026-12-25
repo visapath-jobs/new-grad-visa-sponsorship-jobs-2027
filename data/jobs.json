@@ -165,17 +165,6 @@
     "apply_url": "https://jobs.ashbyhq.com/openart/e4fb6d12-c3ba-44ca-ab25-a39ae5fd8d04/application"
   },
   {
-    "company": "Deducta",
-    "title": "Senior Software Engineer - Backend",
-    "location": "London (London Bridge)",
-    "country": "GB",
-    "salary": "GBP 120,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-27T18:59:44Z",
-    "apply_url": "https://jobs.ashbyhq.com/deducta/ddac6aaf-30fc-496d-aa15-ec797c496e26/application"
-  },
-  {
     "company": "fispan",
     "title": "Product (UX/UI) Designer",
     "location": "Vancouver, British Columbia, Canada",
@@ -187,17 +176,6 @@
     "apply_url": "https://fispan.bamboohr.com/careers/480"
   },
   {
-    "company": "IXL Learning",
-    "title": "Software Engineer (New Graduate)",
-    "location": "San Mateo, CA, United States",
-    "country": "US",
-    "salary": "USD 110,000–135,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-13T00:08:04Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/YOZOZ7/jobs/software-engineer-new-graduate_san-mateo-ca_odus7qls"
-  },
-  {
     "company": "EAi Technologies",
     "title": "Software Quality Assurance Engineer - Entry Level",
     "location": "Vienna, VA",
@@ -207,39 +185,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-06T00:00:00Z",
     "apply_url": "https://eaiti.applytojob.com/apply/jobs/details/9fZhMKFkIW"
-  },
-  {
-    "company": "Fidamy",
-    "title": "Senior Software Engineer",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": "EUR 60,000–80,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-09-14T15:19:32Z",
-    "apply_url": "https://jobs.ashbyhq.com/fidamy/6d176022-56e0-4cdd-819e-ea31909ea290/application"
-  },
-  {
-    "company": "Applied Intuition",
-    "title": "Embedded Software Engineer (New Graduate, 2027)",
-    "location": "Sunnyvale, United States",
-    "country": "US",
-    "salary": "USD 123,000–168,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-08-20T00:00:25Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/SATFpf/jobs/embedded-software-engineer-new-grad-2027_sunnyvale_zory3pii"
-  },
-  {
-    "company": "Applied Intuition",
-    "title": "Software Engineer (New Graduate, 2027)",
-    "location": "Ann Arbor, United States",
-    "country": "US",
-    "salary": "USD 123,000–158,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-08-20T00:00:25Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/SATFpf/jobs/software-engineer-new-grad-december-2026_sunnyvale_5ferztn2"
   },
   {
     "company": "OpenArt AI",
@@ -262,17 +207,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-04-28T00:00:00Z",
     "apply_url": "https://unissant.applicantpro.com/jobs/4070014"
-  },
-  {
-    "company": "Online Filings",
-    "title": "Senior Software Engineer",
-    "location": "London, London, City of, United Kingdom",
-    "country": "GB",
-    "salary": "£50,000 - £65,000",
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-02-12T00:00:00Z",
-    "apply_url": "https://onlinefilings.bamboohr.com/careers/24"
   },
   {
     "company": "Safestore",
@@ -341,28 +275,6 @@
     "apply_url": "https://ats.rippling.com/shipium/jobs/1944d584-7084-4e3a-9bfb-74d83c62a46c"
   },
   {
-    "company": "Advanced Navigation",
-    "title": "Senior Embedded Software Engineer",
-    "location": "Balcatta, Australia",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T22:31:18Z",
-    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/08038d06-83f3-4b8f-997f-bc1a112e64e4"
-  },
-  {
-    "company": "Resurety",
-    "title": "Analyst - Expert Services",
-    "location": "Boston, MA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T21:48:44Z",
-    "apply_url": "https://ats.rippling.com/resurety/jobs/ec126744-cd85-44b5-896d-802582f9c97f"
-  },
-  {
     "company": "Carwow",
     "title": "Business Analyst, RevOps",
     "location": "London",
@@ -372,17 +284,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-15T14:45:39Z",
     "apply_url": "https://jobs.ashbyhq.com/carwow/94231b77-a1b9-445b-8a8e-5c79e59910cf/application"
-  },
-  {
-    "company": "Carwow",
-    "title": "Software Engineer (SDE 3)",
-    "location": "United Kingdom - Remote",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-15T14:11:59Z",
-    "apply_url": "https://jobs.ashbyhq.com/carwow/e5dfb8cd-6d03-4173-b0a0-8912530257c7/application"
   },
   {
     "company": "Ocado Retail",
@@ -570,6 +471,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T04:24:29Z",
     "apply_url": "https://www.optiver.com/join-us/jobs/8984785002/?gh_jid=8984785002"
+  },
+  {
+    "company": "AustralianSuper",
+    "title": "Senior Risk Analyst (RS)",
+    "location": "Melbourne, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "apply_url": "https://ejjl.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1005683"
   },
   {
     "company": "BRP",
@@ -792,17 +704,6 @@
     "apply_url": "https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/Office---Edinburgh/Graduate-Operations-Analyst_JR101472"
   },
   {
-    "company": "Dematic",
-    "title": "Graduate AGV Software Engineer",
-    "location": "Belrose, NSW, Australia",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-10T00:00:00Z",
-    "apply_url": "https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Belrose-NSW-Australia/Graduate-AGV-Software-Engineer_JR-0099412"
-  },
-  {
     "company": "Royal Bank of Canada",
     "title": "Senior Data Scientist, Fraud Applied AI and Innovation",
     "location": "TORONTO, Ontario, Canada",
@@ -935,17 +836,6 @@
     "apply_url": "https://www.landmark.co.uk/current-vacancy?gh_jid=8463056"
   },
   {
-    "company": "NewOrbit Space",
-    "title": "Flight Software Engineer",
-    "location": "Reading, UK",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-08T11:32:19Z",
-    "apply_url": "https://jobs.ashbyhq.com/NewOrbit/abd2bcdc-f966-4c51-8917-1b11ebe0c220/application"
-  },
-  {
     "company": "4C Associates",
     "title": "Digital Transformation Consulting Analyst",
     "location": "London",
@@ -955,28 +845,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-08T11:30:31Z",
     "apply_url": "https://4cassociates-4c-associates.teamtailor.com/jobs/8854048-digital-transformation-consulting-analyst"
-  },
-  {
-    "company": "Callosum",
-    "title": "Senior Software Engineer - Member of Technical Staff",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-08T10:21:20Z",
-    "apply_url": "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9/application"
-  },
-  {
-    "company": "Neara",
-    "title": "Senior Security Engineer (Software & Platform)",
-    "location": "Sydney; Australia Remote",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-07T05:11:05Z",
-    "apply_url": "https://jobs.ashbyhq.com/neara/2d6b5f05-ed72-4237-bbc6-8ae120de8b6b/application"
   },
   {
     "company": "Toyota Connected Europe",
@@ -990,17 +858,6 @@
     "apply_url": "https://toyotaconnected.teamtailor.com/jobs/8833214-ga4-product-analyst"
   },
   {
-    "company": "Quantcast",
-    "title": "Software Engineer",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-02T09:59:52Z",
-    "apply_url": "https://jobs.ashbyhq.com/quantcast/9dff7e55-ebac-4af5-a57c-e3c9892fc5ee/application"
-  },
-  {
     "company": "Kingfisher",
     "title": "Junior Product Lead - Hand Tools & Workshop Equipment",
     "location": "UK-Hampshire-Chandlers Ford",
@@ -1010,17 +867,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-02T05:00:00Z",
     "apply_url": "https://careers-kingfisher2.icims.com/jobs/167626/junior-product-lead---hand-tools-%26-workshop-equipment/job?in_iframe=1"
-  },
-  {
-    "company": "Arista Networks",
-    "title": "Software Engineer Graduate 2026/2027",
-    "location": "Dublin, County Dublin, ie",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-02T00:00:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/aristanetworks/744000164814840"
   },
   {
     "company": "BioMar",
@@ -1221,28 +1067,6 @@
     "apply_url": "https://teamcreation.teamtailor.com/jobs/8748737-product-data-analyst"
   },
   {
-    "company": "CACI Ltd",
-    "title": "Graduate Software Engineer - 2027 (National Security)",
-    "location": "Manchester, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-16T01:00:00Z",
-    "apply_url": "https://jobs.dayforcehcm.com/en-GB/caciltd/CANDIDATEPORTAL/jobs/3317/apply"
-  },
-  {
-    "company": "Leonardo UK",
-    "title": "Graduate Test Software Engineer",
-    "location": "Edinburgh, Midlothian, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-16T00:00:00Z",
-    "apply_url": "https://careers.uk.leonardo.com/gb/en/job/R0034203"
-  },
-  {
     "company": "S&P Global",
     "title": "Analyst, Product Management & Development",
     "location": "London, United Kingdom",
@@ -1320,17 +1144,6 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201620584357_1&source=CC2"
   },
   {
-    "company": "LexisNexis® Risk Solutions",
-    "title": "Tech Accelerate Graduate Program - Software Engineer I",
-    "location": "Alpharetta, GA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-03T00:00:00Z",
-    "apply_url": "https://relx.wd3.myworkdayjobs.com/risksolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836"
-  },
-  {
     "company": "Liberis Ltd",
     "title": "Junior Data Scientist",
     "location": "London, England, United Kingdom",
@@ -1375,17 +1188,6 @@
     "apply_url": "https://uscareers-medpace.icims.com/jobs/12954/entry-level-financial-analyst---revenue/job?hub=6&in_iframe=1"
   },
   {
-    "company": "Leonardo UK",
-    "title": "Graduate Software Engineer",
-    "location": "Luton, Bedfordshire, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-19T00:00:00Z",
-    "apply_url": "https://careers.uk.leonardo.com/gb/en/job/R0032976"
-  },
-  {
     "company": "Beamery",
     "title": "Senior Data Scientist",
     "location": "London, UK",
@@ -1397,17 +1199,6 @@
     "apply_url": "https://jobs.ashbyhq.com/beamery/09782106-a132-437d-b771-d8e3443b9d17/application"
   },
   {
-    "company": "Leonardo UK",
-    "title": "Software Engineer Graduate Apprenticeship",
-    "location": "Edinburgh, Midlothian, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-18T00:00:00Z",
-    "apply_url": "https://careers.uk.leonardo.com/gb/en/job/R0034176"
-  },
-  {
     "company": "Wild Cosmetics",
     "title": "Junior Retail Designer",
     "location": "London, United Kingdom",
@@ -1417,17 +1208,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-16T13:34:38Z",
     "apply_url": "https://careers.wearewild.com/jobs/8559507-junior-retail-designer"
-  },
-  {
-    "company": "Cambridge Consultants",
-    "title": "2027 Graduate Software Engineer - Healthcare (2027 start)",
-    "location": "United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-14T13:02:34Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908214101"
   },
   {
     "company": "ICF",
@@ -1474,37 +1254,15 @@
     "apply_url": "https://equals.bamboohr.com/careers/81"
   },
   {
-    "company": "Wayve",
-    "title": "Software Engineer, AI Libraries",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-05T11:01:31Z",
-    "apply_url": "https://jobs.ashbyhq.com/wayve/82f389e1-b856-4157-ab24-f83f467329e5/application"
-  },
-  {
     "company": "Cambridge Consultants",
-    "title": "Graduate Software Test Engineer (2027 start)",
+    "title": "Graduate Technology Strategy Analyst, Telecommunications (2027 start)",
     "location": "United Kingdom",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-10-01T14:06:03Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908225101"
-  },
-  {
-    "company": "Cambridge Consultants",
-    "title": "Graduate Cloud Software Engineer (2027 start)",
-    "location": "United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-01T13:54:06Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908202101"
+    "posted_at": "2026-10-01T08:49:16Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4965215101"
   },
   {
     "company": "Theodo",
@@ -1551,17 +1309,6 @@
     "apply_url": "https://qualcomm.eightfold.ai/careers/job/446717859953"
   },
   {
-    "company": "VAST Data",
-    "title": "Top Graduate Software Engineer (V-Force - New York)",
-    "location": "New York, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-15T00:16:40Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/OKjqjf/jobs/top-graduate-software-engineer_new-york_3xwtbdgg"
-  },
-  {
     "company": "Friend MTS",
     "title": "Applied AI Data Scientist",
     "location": "London, London, City of, United Kingdom",
@@ -1582,17 +1329,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-09T00:00:00Z",
     "apply_url": "https://friendmts.bamboohr.com/careers/94"
-  },
-  {
-    "company": "LexisNexis® Risk Solutions",
-    "title": "Tech Accelerate Graduate Program - Software Engineer (Boca Raton - June)",
-    "location": "Boca Raton, FL",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-08-31T00:00:00Z",
-    "apply_url": "https://relx.wd3.myworkdayjobs.com/risksolutions/job/Boca-Raton-FL/Tech-Accelerate-Graduate-Program---Software-Engineer--Boca-Raton---June-_R116023-2"
   },
   {
     "company": "InPost UK",
@@ -1672,17 +1408,6 @@
     "apply_url": "https://lanubiaconsult.bamboohr.com/careers/35"
   },
   {
-    "company": "Swisslog UK Ltd",
-    "title": "Graduate Software Engineer Controls Engineering",
-    "location": "Redditch, gb",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2020-01-09T09:57:09Z",
-    "apply_url": "https://jobs.smartrecruiters.com/SwisslogUKLtd/743999703745427-graduate-software-engineer-controls-engineering?oga=true"
-  },
-  {
     "company": "University of the West of England",
     "title": "Machine Learning Data Scientist (KTP Associate)",
     "location": "Bristol, gb",
@@ -1692,17 +1417,6 @@
     "workplace_type": "onsite",
     "posted_at": "2019-10-02T15:08:36Z",
     "apply_url": "https://jobs.smartrecruiters.com/UniversityOfTheWestOfEngland/743999696440528-machine-learning-data-scientist-ktp-associate-?oga=true"
-  },
-  {
-    "company": "EY Global Services",
-    "title": "FS Technology Consulting - Modern Engineering - Software Engineer - Senior Consultant - Dublin",
-    "location": "Dublin 2, IE",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://careers.ey.com/ey/job/Dublin-2-FS-Technology-Consulting-Modern-Engineering-Software-Engineer-Senior-Consultant-Dublin/1443665033/"
   },
   {
     "company": "ByteDance",
@@ -1716,39 +1430,6 @@
     "apply_url": "https://joinbytedance.com/search/7672391016194066693"
   },
   {
-    "company": "ByteDance",
-    "title": "Software Engineer Graduate (AI Infrastructure — Compute Efficiency & Scheduling) - 2027 Start",
-    "location": "San Jose, California, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://joinbytedance.com/search/7668799019359357237"
-  },
-  {
-    "company": "ByteDance",
-    "title": "Software Engineer Graduate (AML-Engine-Forge Platform) - 2027 Start",
-    "location": "San Jose, California, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://joinbytedance.com/search/7673306902554102069"
-  },
-  {
-    "company": "ByteDance",
-    "title": "Software Engineer Graduate (AML-Engine-Orchestration) - 2027 Start (PhD)",
-    "location": "Seattle, Washington, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://joinbytedance.com/search/7672389696568510773"
-  },
-  {
     "company": "Cefetra Group BV",
     "title": "Market Analyst Biofuels",
     "location": "Rotterdam, Zuid-Holland, Netherlands",
@@ -1758,17 +1439,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://cefetragroup.recruitee.com/o/market-analyst-biofuels/c/new"
-  },
-  {
-    "company": "City Football Group Limited",
-    "title": "Graduate Software Engineer",
-    "location": "Manchester, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://careers.cityfootballgroup.com/job/Manchester-Graduate-Software-Engineer/1459354133/"
   },
   {
     "company": "City Football Group Limited",
@@ -1915,39 +1585,6 @@
   },
   {
     "company": "TikTok",
-    "title": "Backend Software Engineer Graduate (Emerging Products & AI Safety) - 2027 Start",
-    "location": "San Jose, California, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://lifeattiktok.com/search/7663036952090347829"
-  },
-  {
-    "company": "TikTok",
-    "title": "Backend Software Engineer Graduate (Feed Safety) - 2027 Start",
-    "location": "Seattle, Washington, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://lifeattiktok.com/search/7663028952600807733"
-  },
-  {
-    "company": "TikTok",
-    "title": "Backend Software Engineer Graduate (Risk & Response) - 2027 Start",
-    "location": "Seattle, Washington, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://lifeattiktok.com/search/7663032057264244997"
-  },
-  {
-    "company": "TikTok",
     "title": "Data Analyst Graduate (Supply Chain and Logistics- Fulfillment Centers Operations) - 2027 Start",
     "location": "Fontana, California, United States of America",
     "country": "US",
@@ -1956,6 +1593,39 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://lifeattiktok.com/search/7675510156642142469"
+  },
+  {
+    "company": "TikTok",
+    "title": "Data Business Analyst - Graduate (GBS) - 2027 Start",
+    "location": "New York, New York, United States of America",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://lifeattiktok.com/search/7690792271319943429"
+  },
+  {
+    "company": "TikTok",
+    "title": "Immigrations Operations Analyst Graduate (Work Visa) - 2027 Start",
+    "location": "San Jose, California, United States of America",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://lifeattiktok.com/search/7691089758729046277"
+  },
+  {
+    "company": "TikTok",
+    "title": "Machine Learning Engineer Graduate (Brand Ads) - 2027 Start",
+    "location": "San Jose, California, United States of America",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://lifeattiktok.com/search/7668663594419374341"
   },
   {
     "company": "Wipro Limited",
