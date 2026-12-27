@@ -1397,6 +1397,17 @@
     "apply_url": "https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-CA---San-Diego-Bldg-AB/Associate-Global-Product-Manager--Acute-Dispensing_R-558001-1"
   },
   {
+    "company": "Kroo Bank Ltd",
+    "title": "Junior Data Protection Analyst",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-30T00:00:00Z",
+    "apply_url": "https://apply.workable.com/j/E378300E5B/apply"
+  },
+  {
     "company": "EDC Engineering Design Consultants LTD.",
     "title": "Graduate Electrical Engineer",
     "location": "Dublin, Ireland",
@@ -1604,17 +1615,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-09T17:30:12Z",
     "apply_url": "https://jobs.ashbyhq.com/relay/d131d425-d96a-4331-9c16-5deecff3e151/application"
-  },
-  {
-    "company": "Vodafone",
-    "title": "Lead Data Scientist",
-    "location": "London, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-11-05T16:48:38Z",
-    "apply_url": "https://vodafone.eightfold.ai/careers/job/563018698347975"
   },
   {
     "company": "OSEDEA",
@@ -1881,28 +1881,6 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/v9N3ax/jobs/associate-product-manager-intern_san-francisco_2yqszilu"
   },
   {
-    "company": "Friend MTS",
-    "title": "Applied AI Data Scientist",
-    "location": "London, London, City of, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-09T00:00:00Z",
-    "apply_url": "https://friendmts.bamboohr.com/careers/95"
-  },
-  {
-    "company": "Friend MTS",
-    "title": "Lead Applied AI Data Scientist",
-    "location": "London, London, City of, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-09T00:00:00Z",
-    "apply_url": "https://friendmts.bamboohr.com/careers/94"
-  },
-  {
     "company": "InPost UK",
     "title": "Graduate - Finance Business Analyst (Edinburgh)",
     "location": "Edinburgh, United Kingdom",
@@ -1978,6 +1956,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-07-03T15:12:37Z",
     "apply_url": "https://jobs.lever.co/theodo/955c9cf4-a8eb-4df6-a5bc-1081a9ea5449/apply"
+  },
+  {
+    "company": "Kroo Bank Ltd",
+    "title": "Data Scientist",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-06-19T00:00:00Z",
+    "apply_url": "https://apply.workable.com/j/697C1D0A62/apply"
   },
   {
     "company": "Optiver",
@@ -2198,5 +2187,16 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://jobs.netapp.com/job/San-Jose-NetApp-Emerging-Talent-Entry-Level-Software-Engineer-%28Systems%29-CA-95128/1451950100/"
+  },
+  {
+    "company": "Optics11",
+    "title": "Partial Discharge Data Scientist",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://optics11.recruitee.com/o/partial-discharge-data-scientist/c/new"
   }
 ]
