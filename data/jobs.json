@@ -748,17 +748,6 @@
     "apply_url": "https://jobs.ashbyhq.com/sophos/9cda058b-8b04-4214-b2f8-a38794985b64/application"
   },
   {
-    "company": "MSX International",
-    "title": "Product Analyst - Dealer Activation Lead",
-    "location": "Basildon, England, gb",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-23T08:28:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/MSXInternational/3743990017601166-product-analyst-dealer-activation-lead?oga=true"
-  },
-  {
     "company": "STERIS",
     "title": "Associate Product Manager",
     "location": "Mentor, Ohio, United States",
@@ -812,6 +801,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-22T17:26:02Z",
     "apply_url": "https://ats.rippling.com/vulcanforms/jobs/14d24692-5f27-4459-90bd-c63520722e48"
+  },
+  {
+    "company": "New York Psychotherapy and Counseling Center",
+    "title": "Business Solutions Analyst, EHR & Enterprise Platforms (Hybrid)",
+    "location": "Queens, NY, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T15:28:02Z",
+    "apply_url": "https://jobs.smartrecruiters.com/newyorkpsychotherapyandcounselingcenter/744000168557807"
   },
   {
     "company": "MongoDB",
@@ -944,17 +944,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-21T00:00:00Z",
     "apply_url": "https://apply.workable.com/j/03EF400931/apply"
-  },
-  {
-    "company": "Medtronic",
-    "title": "Associate Product Manager – Carotid Portfolio (Onsite in Irvine, CA)",
-    "location": "Irvine, California, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-19T00:00:00Z",
-    "apply_url": "https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/Irvine-California-United-States-of-America/Associate-Product-Manager---Carotid-Portfolio--Onsite-in-Irvine--CA-_R82250-1"
   },
   {
     "company": "Shipium",
@@ -1395,6 +1384,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-30T21:17:00Z",
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201525915352_1&source=CC2"
+  },
+  {
+    "company": "Becton, Dickinson and Company",
+    "title": "Associate Global Product Manager, Acute Dispensing",
+    "location": "USA CA - San Diego Bldg A&B",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-30T00:00:00Z",
+    "apply_url": "https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-CA---San-Diego-Bldg-AB/Associate-Global-Product-Manager--Acute-Dispensing_R-558001-1"
   },
   {
     "company": "EDC Engineering Design Consultants LTD.",
