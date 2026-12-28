@@ -11,17 +11,6 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=51c37692-2a31-4483-9a40-7d4bf5fe276f&ccId=19000101_000001&lang=en_US&jobId=9202989308578_8&source=CC2"
   },
   {
-    "company": "Central Pacific Bank",
-    "title": "Fraud Analyst I-II",
-    "location": "Honolulu, HI, US",
-    "country": "US",
-    "salary": "USD 43,680–62,956/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T09:01:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=00790905-64d0-4a6c-a64d-2cba88c918c3&ccId=19000101_000001&lang=en_US&jobId=9206196522457_203&source=CC2"
-  },
-  {
     "company": "Ambient.ai",
     "title": "Sales Operations Analyst",
     "location": "Redwood City; Buenos Aires; Argentina",
@@ -31,6 +20,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-24T00:09:00Z",
     "apply_url": "https://jobs.ashbyhq.com/ambient.ai/3f606507-7af2-4f4b-be1f-84db929cd272/application"
+  },
+  {
+    "company": "Guy's & St Thomas' Foundation",
+    "title": "Business and Process Analyst",
+    "location": "London, Hybrid",
+    "country": "GB",
+    "salary": "GBP 50,000",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T17:22:38Z",
+    "apply_url": "https://gsttfoundation.pinpointhq.com/en/postings/9c718c34-7a59-414e-bdd7-6404ff6ccd92"
   },
   {
     "company": "MeridianLink",
@@ -53,6 +53,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-22T21:21:00Z",
     "apply_url": "https://wealthcounsel-llc.gnahiring.com/job/1085636/associate-product-manager-virtual-full-time"
+  },
+  {
+    "company": "Smithsonian Institution",
+    "title": "Data Scientist, IS-1560-12",
+    "location": "Front Royal, VA",
+    "country": "US",
+    "salary": "USD 102,415–133,142",
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-22T19:40:37Z",
+    "apply_url": "https://trustcareers.si.edu/en/postings/84ea59bb-92d2-4ff6-a2e2-b0af82269c9e"
   },
   {
     "company": "Inovalon",
@@ -88,15 +99,15 @@
     "apply_url": "https://jobs.ashbyhq.com/hinge-health/6cc6d4ca-561b-44b9-8ae3-e61f7b2b454c/application"
   },
   {
-    "company": "ClickHouse",
-    "title": "Sr. Commission Analyst",
-    "location": "United States",
+    "company": "Hinge Health",
+    "title": "Quality Analyst",
+    "location": "San Francisco-HQ",
     "country": "US",
-    "salary": "USD 135,000–165,000/year",
+    "salary": "USD 86,800–130,200/year",
     "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T16:40:16Z",
-    "apply_url": "https://jobs.ashbyhq.com/clickhouse/f6b9608e-6f42-4d0a-8a90-2cf7cc669e9b/application"
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-21T19:48:07Z",
+    "apply_url": "https://jobs.ashbyhq.com/hinge-health/0211cf7e-8772-43f9-ae58-3597680b5399/application"
   },
   {
     "company": "Embedding VC",
@@ -174,6 +185,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-11T00:13:20Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/3FaMvc/jobs/entry-level-software-engineer_us_rakvtp7u"
+  },
+  {
+    "company": "Infinite Lambda",
+    "title": "EMEA | Senior Data Product Owner / Business Analyst (Consulting)",
+    "location": "UK; Sofia; Hungary; Slovakia",
+    "country": "GB",
+    "salary": "EUR 4,000–8,000/month",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-08T09:59:13Z",
+    "apply_url": "https://jobs.ashbyhq.com/Infinite%20Lambda/edfa76cd-92f3-44ee-84a2-7e3eba52cd93/application"
   },
   {
     "company": "Global Information Technology",
@@ -671,6 +693,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/AdlerAllan1/744000168766870-seasonal-graduate-ecologist?oga=true"
   },
   {
+    "company": "NYX LLC",
+    "title": "Network Analyst",
+    "location": "New Albany Indiana",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-23T15:15:58Z",
+    "apply_url": "https://nyx.pinpointhq.com/en/postings/42fd9547-bc6b-4012-8009-d598453e084b"
+  },
+  {
     "company": "Autotrader",
     "title": "Data Scientist",
     "location": "Manchester",
@@ -900,17 +933,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-21T19:18:03Z",
     "apply_url": "https://ats.rippling.com/vortex-companies-llc/jobs/e5230955-a4cb-4a7c-9f74-121385166b2b"
-  },
-  {
-    "company": "Coalition, Inc.",
-    "title": "Senior Incident Response Analyst",
-    "location": "Any location, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T16:45:48Z",
-    "apply_url": "https://www.coalitioninc.com/job-posting?gh_jid=4762696005"
   },
   {
     "company": "EDC Engineering Design Consultants LTD.",
@@ -1430,17 +1452,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/Experian/744000163645044-software-developer-in-test-sdet-?oga=true"
   },
   {
-    "company": "University of Edinburgh",
-    "title": "SEOSAW Office Data Scientist",
-    "location": "Edinburgh - Kings Buildings, Midlothian, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-11-23T00:00:00Z",
-    "apply_url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15243"
-  },
-  {
     "company": "Ministry Brands",
     "title": "Senior Software Developer - eCommerce",
     "location": "Galway, Ireland",
@@ -1604,17 +1615,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-09T17:30:12Z",
     "apply_url": "https://jobs.ashbyhq.com/relay/d131d425-d96a-4331-9c16-5deecff3e151/application"
-  },
-  {
-    "company": "Relay Technologies",
-    "title": "Staff Product Analyst, Driver Supply",
-    "location": "London - Hybrid",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-09T17:29:03Z",
-    "apply_url": "https://jobs.ashbyhq.com/relay/d643918b-54e7-4ece-bea7-23080c65855b/application"
   },
   {
     "company": "OSEDEA",
