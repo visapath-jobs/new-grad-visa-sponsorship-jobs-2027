@@ -33,6 +33,17 @@
     "apply_url": "https://jobs.ashbyhq.com/ambient.ai/3f606507-7af2-4f4b-be1f-84db929cd272/application"
   },
   {
+    "company": "Rogue Credit Union",
+    "title": "Commercial Credit Analyst II or Senior (DOE)",
+    "location": "South Medford Plaza, Medford, OR, US; Remote OR, OR, US",
+    "country": "US",
+    "salary": "USD 63,895.52–79,869.4/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-23T23:27:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=51c37692-2a31-4483-9a40-7d4bf5fe276f&ccId=19000101_000001&lang=en_US&jobId=9202986991554_1&source=CC2"
+  },
+  {
     "company": "Guy's & St Thomas' Foundation",
     "title": "Business and Process Analyst",
     "location": "London, Hybrid",
@@ -44,6 +55,17 @@
     "apply_url": "https://gsttfoundation.pinpointhq.com/en/postings/9c718c34-7a59-414e-bdd7-6404ff6ccd92"
   },
   {
+    "company": "TOTO USA",
+    "title": "SAP MM Business Process Analyst",
+    "location": "Fairburn, GA, Fairburn, GA, US",
+    "country": "US",
+    "salary": "USD 82,000–88,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:31:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=039c33a5-874e-4c8a-ae33-7d47f43c8836&ccId=19000101_000001&lang=en_US&jobId=9201589156749_1&source=CC2"
+  },
+  {
     "company": "MeridianLink",
     "title": "Sr. PCI Compliance Analyst",
     "location": "US Remote",
@@ -53,6 +75,28 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-22T22:57:28Z",
     "apply_url": "https://jobs.ashbyhq.com/meridianlink/e66eb49d-9934-401e-870f-fb184c663c08/application"
+  },
+  {
+    "company": "WEALTHCOUNSEL LLC",
+    "title": "Associate Product Manager (Virtual, Full Time)",
+    "location": "Remote - Jersey City, NJ",
+    "country": "US",
+    "salary": "USD 80,000–95,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-22T21:21:00Z",
+    "apply_url": "https://wealthcounsel-llc.gnahiring.com/job/1085636/associate-product-manager-virtual-full-time"
+  },
+  {
+    "company": "Smithsonian Institution",
+    "title": "Data Scientist, IS-1560-12",
+    "location": "Front Royal, VA",
+    "country": "US",
+    "salary": "USD 102,415–133,142",
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-22T19:40:37Z",
+    "apply_url": "https://trustcareers.si.edu/en/postings/84ea59bb-92d2-4ff6-a2e2-b0af82269c9e"
   },
   {
     "company": "Inovalon",
@@ -99,15 +143,15 @@
     "apply_url": "https://jobs.ashbyhq.com/embedding-vc/691b6b78-7b75-4762-9475-816ad85fe036/application"
   },
   {
-    "company": "Embedding VC",
-    "title": "Senior Product Designer — Agentic Creation",
-    "location": "San Carlos, CA",
+    "company": "Cheiron",
+    "title": "Associate Product Manager, Technical (Los Altos)",
+    "location": "Los Altos",
     "country": "US",
-    "salary": "USD 200,000–350,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-18T04:42:03Z",
-    "apply_url": "https://jobs.ashbyhq.com/embedding-vc/86eca10f-f69f-420b-8a08-724ad4022e48/application"
+    "salary": "USD 100,000–200,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-16T02:23:48Z",
+    "apply_url": "https://jobs.ashbyhq.com/Cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application"
   },
   {
     "company": "UAB-ONLINE B.V.",
@@ -121,26 +165,15 @@
     "apply_url": "https://careers.uab-online.com/o/maritime-product-builder-product-owner-analyst-1/c/new"
   },
   {
-    "company": "Workday",
-    "title": "Principle Machine Learning Engineer",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": "EUR 116,000–174,000/year",
-    "visa_status": "registry_employer",
+    "company": "fal",
+    "title": "Senior Data Scientist, Growth (Acquisition)",
+    "location": "San Francisco",
+    "country": "US",
+    "salary": "USD 190,000–230,000/year",
+    "visa_status": "stated_yes",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:24:29Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/principle-machine-learning-engineer_ie_xiav2o4l"
-  },
-  {
-    "company": "Workday",
-    "title": "Senior Machine Learning Engineer",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": "EUR 96,000–144,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:24:26Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-machine-learning-engineer_ie_m2nvlk7a"
+    "posted_at": "2026-12-15T00:04:04Z",
+    "apply_url": "https://jobs.ashbyhq.com/fal-ai/acdc7a13-1b96-4b7c-9764-22b3c14e5014/application"
   },
   {
     "company": "Motorola Solutions",
@@ -154,17 +187,6 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/3FaMvc/jobs/entry-level-software-engineer_us_rakvtp7u"
   },
   {
-    "company": "Curinos",
-    "title": "Staff Machine Learning Engineer",
-    "location": "Toronto, ON, CA",
-    "country": "CA",
-    "salary": "CAD 130,000–180,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-10T03:13:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d6d36b1-bedf-4c57-88e7-3817e50bbf21&ccId=19000101_000001&lang=en_US&jobId=9202700962799_105&source=CC2"
-  },
-  {
     "company": "Infinite Lambda",
     "title": "EMEA | Senior Data Product Owner / Business Analyst (Consulting)",
     "location": "UK; Sofia; Hungary; Slovakia",
@@ -174,6 +196,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-08T09:59:13Z",
     "apply_url": "https://jobs.ashbyhq.com/Infinite%20Lambda/edfa76cd-92f3-44ee-84a2-7e3eba52cd93/application"
+  },
+  {
+    "company": "Global Information Technology",
+    "title": "Senior Data Scientist",
+    "location": "Irvine, CA 92614, USA",
+    "country": "US",
+    "salary": "USD 75–105/hour",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T00:00:00Z",
+    "apply_url": "https://globalinformation.applicantpro.com/jobs/4300123"
   },
   {
     "company": "Auxilium Health",
@@ -187,6 +220,39 @@
     "apply_url": "https://auxhealth.applytojob.com/apply/jobs/details/KYy05iQVBI"
   },
   {
+    "company": "Ekimetrics",
+    "title": "Junior Business Scientist, Data Science and Marketing Effectiveness",
+    "location": "New York, New York, United States",
+    "country": "US",
+    "salary": "USD 75,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-05T00:01:38Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/0dpGPVk/jobs/junior-business-scientist-data-science-and-marketing-effectiveness_new-york"
+  },
+  {
+    "company": "Omada Health",
+    "title": "Associate Product Manager (Data Governance)",
+    "location": "United States",
+    "country": "US",
+    "salary": "USD 104,000–149,500/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-03T00:18:29Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/wletUh/jobs/associate-product-manager-data-governance_us_dsqxxddj"
+  },
+  {
+    "company": "Beamery",
+    "title": "Data Scientist",
+    "location": "London, UK",
+    "country": "GB",
+    "salary": "GBP 55,000–65,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-01T21:27:03Z",
+    "apply_url": "https://jobs.ashbyhq.com/beamery/5ce07b84-9eff-40a1-98c9-19bec35dd95e/application"
+  },
+  {
     "company": "Lawhive",
     "title": "Senior Data Analyst, Product",
     "location": "London",
@@ -198,15 +264,37 @@
     "apply_url": "https://jobs.ashbyhq.com/lawhive/8eb5a0ba-6477-45ff-af70-d254b6dbabbe/application"
   },
   {
-    "company": "fispan",
-    "title": "Product (UX/UI) Designer",
-    "location": "Vancouver, British Columbia, Canada",
-    "country": "CA",
-    "salary": "$96,000 - $107,000",
+    "company": "IXL Learning",
+    "title": "IXL Associate Product Manager",
+    "location": "San Mateo, CA, United States",
+    "country": "US",
+    "salary": "USD 105,000–140,000/year",
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-10-27T00:00:00Z",
-    "apply_url": "https://fispan.bamboohr.com/careers/480"
+    "posted_at": "2026-11-27T00:08:20Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/YOZOZ7/jobs/ixl-associate-product-manager_san-mateo-ca_kiwbrxhw"
+  },
+  {
+    "company": "Wealthsimple Technologies",
+    "title": "Senior Data Scientist, Banking Data",
+    "location": "Remote (Canada)",
+    "country": "CA",
+    "salary": "CAD 154,400–193,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-13T19:48:04Z",
+    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892/application"
+  },
+  {
+    "company": "IXL Learning",
+    "title": "Associate Product Manager (New Graduate)",
+    "location": "San Mateo, CA, United States",
+    "country": "US",
+    "salary": "USD 95,000–120,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-13T00:08:03Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/YOZOZ7/jobs/associate-product-manager-new-graduate_san-mateo-ca_zkiifqez"
   },
   {
     "company": "EAi Technologies",
@@ -220,6 +308,17 @@
     "apply_url": "https://eaiti.applytojob.com/apply/jobs/details/9fZhMKFkIW"
   },
   {
+    "company": "IXL Learning",
+    "title": "Associate Product Manager (Rosetta Stone)",
+    "location": "San Mateo, CA, United States",
+    "country": "US",
+    "salary": "USD 105,000–140,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-08-29T00:06:05Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/YOZOZ7/jobs/associate-product-manager-rosetta-stone_san-mateo-ca_dykig4bc"
+  },
+  {
     "company": "OpenArt AI",
     "title": "Product UI/UX Designer - Junior Level",
     "location": "San Francisco",
@@ -229,6 +328,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-06-08T23:21:54Z",
     "apply_url": "https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d/application"
+  },
+  {
+    "company": "Samsara",
+    "title": "Associate Product Manager",
+    "location": "San Francisco",
+    "country": "US",
+    "salary": "USD 81,000–137,000",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": null,
+    "apply_url": "https://samsara.pinpointhq.com/en/postings/33be90c9-b316-43de-9037-c5b3897bc45a"
   },
   {
     "company": "Derex Technologies Inc",
@@ -286,6 +396,17 @@
     "apply_url": "https://vodafone.eightfold.ai/careers/job/563018698278837"
   },
   {
+    "company": "Lactalis American Group Inc",
+    "title": "FSQ Product Associate Manager",
+    "location": "Maple Grove, MN, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T14:02:46Z",
+    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4563013"
+  },
+  {
     "company": "Mayborn UK Limited",
     "title": "eCommerce Business Intelligence Analyst",
     "location": "Newcastle upon Tyne, United Kingdom",
@@ -339,6 +460,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-24T01:52:00Z",
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201654192089_31&source=CC2"
+  },
+  {
+    "company": "AstraZeneca",
+    "title": "Applied AI Data Scientist",
+    "location": "Australia – New South Wales",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T00:00:00Z",
+    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/careers/job/Australia--New-South-Wales/Applied-AI-Data-Scientist_R-267209"
   },
   {
     "company": "Beak & Johnston",
@@ -440,6 +572,17 @@
     "apply_url": "https://nyx.pinpointhq.com/en/postings/42fd9547-bc6b-4012-8009-d598453e084b"
   },
   {
+    "company": "Autotrader",
+    "title": "Data Scientist",
+    "location": "Manchester",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T14:45:57Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/5088122101"
+  },
+  {
     "company": "Primark",
     "title": "TVM Security Analyst",
     "location": "Dublin, ie",
@@ -495,6 +638,17 @@
     "apply_url": "https://jobs.datenna.com/o/senior-osint-data-analyst-3/c/new"
   },
   {
+    "company": "TEKenable",
+    "title": "Microsoft Senior Business Analyst - Client workshops",
+    "location": "Dublin, County Dublin, IE",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T12:52:33Z",
+    "apply_url": "https://apply.workable.com/j/7D5FEDA256"
+  },
+  {
     "company": "Sibylline Ltd",
     "title": "Embedded PSOC Analyst",
     "location": "London, England, gb",
@@ -504,6 +658,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-23T11:21:31Z",
     "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000168722181-embedded-psoc-analyst?oga=true"
+  },
+  {
+    "company": "Travel Counsellors",
+    "title": "Senior Data & AI Scientist",
+    "location": "Manchester, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T11:15:13Z",
+    "apply_url": "https://careers.travelcounsellors.com/jobs/8939981-senior-data-ai-scientist"
   },
   {
     "company": "The Walt Disney Company",
@@ -561,6 +726,28 @@
     "apply_url": "https://globalinformation.applicantpro.com/jobs/4316990"
   },
   {
+    "company": "RSL Care RDNS Limited",
+    "title": "Principal Analyst - Workday",
+    "location": "Sydney CBD, Inner West & Eastern Suburbs Sydney NSW",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T00:00:00Z",
+    "apply_url": "https://boltonclarke.wd105.myworkdayjobs.com/Careers/job/Sydney-CBD-Inner-West--Eastern-Suburbs-Sydney-NSW/Principal-Analyst---Workday_JR003796"
+  },
+  {
+    "company": "RSM Australia",
+    "title": "Senior Analyst",
+    "location": "Perth",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:00:00Z",
+    "apply_url": "https://rsmaus.wd105.myworkdayjobs.com/RSMCareers/job/Perth/Senior-Analyst_JR101315"
+  },
+  {
     "company": "Saskatchewan Health Authority",
     "title": "Information Technology Senior Analyst",
     "location": "Saskatoon, SK, Canada",
@@ -570,6 +757,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T00:00:00Z",
     "apply_url": "https://emqk.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/149790"
+  },
+  {
+    "company": "STERIS",
+    "title": "Associate Product Manager",
+    "location": "Mentor, Ohio, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:00:00Z",
+    "apply_url": "https://careers.steris.com/fr/fr/job/57871"
   },
   {
     "company": "MedHealth",
@@ -583,37 +781,37 @@
     "apply_url": "https://jobs.smartrecruiters.com/MedHealth3/744000168631069-graduate-program-rehabilitation-consultant-occupational-therapist-or-exercise-physiologist?oga=true"
   },
   {
-    "company": "Episode Six",
-    "title": "Privacy and Compliance Operations Analyst",
-    "location": "United Kingdom",
+    "company": "Avery Dennison",
+    "title": "Associate Product Manager, Media Solutions",
+    "location": "Little Rock, AR, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-22T22:08:27Z",
+    "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000168625859-associate-product-manager-media-solutions?oga=true"
+  },
+  {
+    "company": "Vodafone",
+    "title": "VodafoneThree 2027 Level 6 Data Scientist Apprenticeship",
+    "location": "GB",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T18:02:38Z",
-    "apply_url": "https://job-boards.greenhouse.io/episodesix/jobs/6304535004"
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-22T10:01:29Z",
+    "apply_url": "https://vodafone.eightfold.ai/careers/job/563018698590887"
   },
   {
-    "company": "VulcanForms",
-    "title": "Staff Inventory Control Analyst",
-    "location": "Devens, MA",
+    "company": "L.L.Bean",
+    "title": "Retail Associate Store Manager, Head of Visual Merchandising & Product",
+    "location": "Indianapolis, IN",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-22T17:26:02Z",
-    "apply_url": "https://ats.rippling.com/vulcanforms/jobs/14d24692-5f27-4459-90bd-c63520722e48"
-  },
-  {
-    "company": "New York Psychotherapy and Counseling Center",
-    "title": "Business Solutions Analyst, EHR & Enterprise Platforms (Hybrid)",
-    "location": "Queens, NY, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T15:28:02Z",
-    "apply_url": "https://jobs.smartrecruiters.com/newyorkpsychotherapyandcounselingcenter/744000168557807"
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Indianapolis-IN/Retail-Associate-Store-Manager_JR11354"
   },
   {
     "company": "Plum Fintech",
@@ -638,15 +836,48 @@
     "apply_url": "https://itw.wd5.myworkdayjobs.com/external/job/Glenview---60025---Corporate/Strategic-Market-Analyst-Graduate-Intern---Summer-2027_JR11645"
   },
   {
-    "company": "ELLKAY",
-    "title": "Staff Machine Learning Engineer - Agentic AI",
-    "location": "US",
+    "company": "Shipium",
+    "title": "Senior Data Scientist",
+    "location": "Seattle, WA",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-19T02:46:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5154a6eb-14d1-4663-b31c-c91a4fc4a51a&ccId=9200096284196_2&lang=en_US&jobId=9201860144978_1&source=CC2"
+    "posted_at": "2026-12-18T18:25:31Z",
+    "apply_url": "https://ats.rippling.com/shipium/jobs/1944d584-7084-4e3a-9bfb-74d83c62a46c"
+  },
+  {
+    "company": "Embedding VC",
+    "title": "Product UI/UX Designer - Junior Level",
+    "location": "San Francisco Bay Area",
+    "country": "US",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-18T04:39:40Z",
+    "apply_url": "https://jobs.ashbyhq.com/embedding-vc/9fa3c147-2caa-4231-bd99-3cb7d76c180a/application"
+  },
+  {
+    "company": "Prachub",
+    "title": "Junior Data Scientist",
+    "location": "San Francisco",
+    "country": "US",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-18T00:56:58Z",
+    "apply_url": "https://wellfound.com/jobs/5375029-junior-data-scientist"
+  },
+  {
+    "company": "The Walt Disney Company",
+    "title": "Associate Product Design & Development Manager",
+    "location": "London, London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T10:00:31Z",
+    "apply_url": "https://join.disneycareers.com/global/en/job/10166411"
   },
   {
     "company": "Woozle Research",
@@ -660,6 +891,50 @@
     "apply_url": "https://apply.workable.com/j/E5F16B764D"
   },
   {
+    "company": "Royal Bank of Canada",
+    "title": "2027 CFO, Summer AI & Data Scientist Intern (12 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194718"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "title": "Data Scientist, Global AML Transaction Monitoring",
+    "location": "TORONTO, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T00:00:00Z",
+    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000190265"
+  },
+  {
+    "company": "Aston Villa Football Club",
+    "title": "Associate Product Manager (App)",
+    "location": "Bodymoor Heath Training Ground",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:00:00Z",
+    "apply_url": "https://avfc.wd502.myworkdayjobs.com/avfc_careers/job/Bodymoor-Heath-Training-Ground/Associate-Product-Manager--App-_JR00282"
+  },
+  {
+    "company": "Bank of England",
+    "title": "Data Scientist in Reporting, Disclosure and Data Strategy - Prudential Policy",
+    "location": "Leeds, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:00:00Z",
+    "apply_url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/3088"
+  },
+  {
     "company": "Akeneo",
     "title": "Senior Product Designer",
     "location": "London, United Kingdom",
@@ -669,6 +944,39 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T16:32:38Z",
     "apply_url": "https://careers.akeneo.com/jobs/8885102-senior-product-designer"
+  },
+  {
+    "company": "BRP",
+    "title": "Data Scientist, Customer Analytics",
+    "location": "Sherbrooke, CA-Quebec, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "apply_url": "https://careers.brp.com/global/en/job/37487"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "title": "2027 Summer - ECCO, Data Scientist Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194133"
+  },
+  {
+    "company": "DeVry Greenhouses",
+    "title": "Junior Data Analyst",
+    "location": "Chilliwack, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-11T17:26:53Z",
+    "apply_url": "https://careers.devrygreenhouses.com/jobs/758088-junior-data-analyst"
   },
   {
     "company": "The MISSION Group",
@@ -682,6 +990,17 @@
     "apply_url": "https://careers.krowgroup.com/jobs/8874350-junior-digital-creative-designer"
   },
   {
+    "company": "Optima Partners",
+    "title": "Senior/Lead Health Data Scientist – Statistical Genetics",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-11T09:32:32Z",
+    "apply_url": "https://careers.optimapartners.co.uk/jobs/8871385-senior-lead-health-data-scientist-statistical-genetics"
+  },
+  {
     "company": "Vortexa",
     "title": "Graduate Energy Market Analyst - September 2027 Start",
     "location": "London, United Kingdom",
@@ -693,6 +1012,50 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/zoe2sY/jobs/graduate-energy-market-analyst-september-2027-start_london_plwdcz4y"
   },
   {
+    "company": "Becton, Dickinson and Company",
+    "title": "Associate Product Manager SaaS, Acute Dispensing",
+    "location": "USA CA - San Diego Bldg A&B",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-11T00:00:00Z",
+    "apply_url": "https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-CA---San-Diego-Bldg-AB/Associate-Global-Product-Manager--Acute-Dispensing_R-558765-1"
+  },
+  {
+    "company": "Kwalee",
+    "title": "Associate Product Marketing Manager",
+    "location": "Leamington Spa, England",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-10T09:25:12Z",
+    "apply_url": "https://jobs.eu.lever.co/kwalee/f82367ea-8f65-4792-89ea-ca4e2973574e/apply"
+  },
+  {
+    "company": "Navitus Health Solutions, LLC",
+    "title": "Associate Product Manager",
+    "location": "UNAVAILABLE, UNAVAILABLE, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-10T05:00:00Z",
+    "apply_url": "https://careers-navitus.icims.com/jobs/7652/associate-product-manager/job?in_iframe=1"
+  },
+  {
+    "company": "Neara",
+    "title": "Product Data Scientist",
+    "location": "Australia Remote",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-10T04:16:32Z",
+    "apply_url": "https://jobs.ashbyhq.com/neara/60d79092-d72f-458b-9eff-73ab9b4adc85/application"
+  },
+  {
     "company": "Clearwater Analytics",
     "title": "Graduate Operations Analyst (Oct/Nov 2026 Start Date)",
     "location": "Office - Edinburgh",
@@ -702,6 +1065,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-10T00:00:00Z",
     "apply_url": "https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/Office---Edinburgh/Graduate-Operations-Analyst_JR101472"
+  },
+  {
+    "company": "SPS Commerce",
+    "title": "Associate Product Manager",
+    "location": "US AR Rogers Office",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-10T00:00:00Z",
+    "apply_url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-AR-Rogers-Office/Associate-Product-Manager_R-001618"
   },
   {
     "company": "University of Waterloo",
@@ -737,6 +1111,17 @@
     "apply_url": "https://careers-australia-atlassian.icims.com/jobs/27427/principal-product-designer%2c-service-collection/job?in_iframe=1"
   },
   {
+    "company": "Mueller Water Products",
+    "title": "Associate Product Manager",
+    "location": "Chattanooga, TN",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-05T00:00:00Z",
+    "apply_url": "https://muellerwaterproducts.wd5.myworkdayjobs.com/mueller/job/Chattanooga-TN/Associate-Product-Manager_R6951"
+  },
+  {
     "company": "Toyota Connected Europe",
     "title": "GA4 Product Analyst",
     "location": "London",
@@ -759,15 +1144,48 @@
     "apply_url": "https://careers-kingfisher2.icims.com/jobs/167626/junior-product-lead---hand-tools-%26-workshop-equipment/job?in_iframe=1"
   },
   {
-    "company": "BioMar",
-    "title": "Junior Formulator (Product Control)",
-    "location": "BioMar Australia Wesley Vale",
+    "company": "Moment Energy",
+    "title": "Battery Data Scientist - Diagnostics and Prognostics",
+    "location": "Surrey, BC",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-02T01:53:47Z",
+    "apply_url": "https://job-boards.greenhouse.io/momentenergy/jobs/4530177009"
+  },
+  {
+    "company": "Booz Allen Hamilton",
+    "title": "Data Scientist, Junior",
+    "location": "Stafford, VA | Quantico, VA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-01T00:00:00Z",
+    "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560"
+  },
+  {
+    "company": "Integra LifeSciences",
+    "title": "Associate Manager, Product Trend Analytics & Signal Detection",
+    "location": "US-NJ-Princeton-100-Headquarters",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-01T00:00:00Z",
+    "apply_url": "https://integralife.wd1.myworkdayjobs.com/careers/job/US-NJ-Princeton-100-Headquarters/Associate-Manager--Product-Trend-Analytics---Signal-Detection_JR-6917"
+  },
+  {
+    "company": "TPG Telecom",
+    "title": "Data Scientist",
+    "location": "Barangaroo, NSW, Australia",
     "country": "AU",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "onsite",
+    "workplace_type": "hybrid",
     "posted_at": "2026-12-01T00:00:00Z",
-    "apply_url": "https://biomarpeople.wd3.myworkdayjobs.com/biomar/job/BioMar-Australia-Wesley-Vale/Junior-Formulator--Product-Control-_R4559-1"
+    "apply_url": "https://fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1477"
   },
   {
     "company": "Moffatt & Nichol",
@@ -781,6 +1199,28 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201525915352_1&source=CC2"
   },
   {
+    "company": "Becton, Dickinson and Company",
+    "title": "Associate Global Product Manager, Acute Dispensing",
+    "location": "USA CA - San Diego Bldg A&B",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-30T00:00:00Z",
+    "apply_url": "https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-CA---San-Diego-Bldg-AB/Associate-Global-Product-Manager--Acute-Dispensing_R-558001-1"
+  },
+  {
+    "company": "Kroo Bank Ltd",
+    "title": "Junior Data Protection Analyst",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-30T00:00:00Z",
+    "apply_url": "https://apply.workable.com/j/E378300E5B/apply"
+  },
+  {
     "company": "EDC Engineering Design Consultants LTD.",
     "title": "Graduate Electrical Engineer",
     "location": "Dublin, Ireland",
@@ -790,6 +1230,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-27T00:00:00Z",
     "apply_url": "https://edcengineering.bamboohr.com/careers/139"
+  },
+  {
+    "company": "Oxford BioTherapeutics",
+    "title": "Senior Data Scientist",
+    "location": "Oxford, Oxfordshire, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-27T00:00:00Z",
+    "apply_url": "https://oxfordbiotherapeutics.bamboohr.com/careers/93"
   },
   {
     "company": "Volkert",
@@ -812,6 +1263,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-19T14:37:24Z",
     "apply_url": "https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093"
+  },
+  {
+    "company": "Genomics",
+    "title": "Scientist - Phenotypic Data",
+    "location": "London; Oxford; Research Triangle Park",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-19T13:38:57Z",
+    "apply_url": "https://jobs.ashbyhq.com/genomics/e7bdfb22-5f35-4f0b-80f8-1df2a77b5d36/application"
   },
   {
     "company": "KOHO Financial",
@@ -858,17 +1320,6 @@
     "apply_url": "https://doctify.teamtailor.com/jobs/8750023-senior-product-designer"
   },
   {
-    "company": "Prosus",
-    "title": "Senior Machine Learning Engineer, Evals",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-16T15:21:13Z",
-    "apply_url": "https://jobs.ashbyhq.com/prosus/5a1479d7-121a-4862-9dab-e27a709e0751/application"
-  },
-  {
     "company": "Team Creation Limited",
     "title": "Product Data Analyst",
     "location": "London",
@@ -902,6 +1353,17 @@
     "apply_url": "https://pwc.wd3.myworkdayjobs.com/nonpublic_postings/job/Cork/XMLNAME-2027-Assurance-Graduate-Programme---Cork_755775WD"
   },
   {
+    "company": "BIS Safety Software",
+    "title": "Junior Data Analyst",
+    "location": "Sherwood Park, Alberta",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-09T21:40:55Z",
+    "apply_url": "https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b/apply"
+  },
+  {
     "company": "Relay Technologies",
     "title": "Staff Product Analyst, Trust and Safety",
     "location": "London - Hybrid",
@@ -913,26 +1375,15 @@
     "apply_url": "https://jobs.ashbyhq.com/relay/d131d425-d96a-4331-9c16-5deecff3e151/application"
   },
   {
-    "company": "Buttermilk",
-    "title": "Junior Brand Designer",
-    "location": "London, United Kingdom",
+    "company": "Liberis Ltd",
+    "title": "Junior Data Scientist",
+    "location": "London, England, United Kingdom",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-11-09T14:02:21Z",
-    "apply_url": "https://buttermilk.teamtailor.com/jobs/8691306-junior-brand-designer"
-  },
-  {
-    "company": "Moffatt & Nichol",
-    "title": "Architect, Landscape Architect or Designer – Junior Level",
-    "location": "Oakland, CA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-04T04:26:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201620584357_1&source=CC2"
+    "posted_at": "2026-10-26T00:22:06Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/jVcMpo/jobs/junior-data-scientist_london"
   },
   {
     "company": "Cambridge Consultants",
@@ -946,6 +1397,17 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5014008101"
   },
   {
+    "company": "Prolific Academic Ltd",
+    "title": "Data Scientist - Research Participants - United Kingdom",
+    "location": "Remote; United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-19T15:44:01Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5015879101"
+  },
+  {
     "company": "Medpace, Inc.",
     "title": "Entry-Level Financial Analyst - Revenue",
     "location": "United States-OH-Cincinnati | United States-OH-Cincinnati",
@@ -957,15 +1419,26 @@
     "apply_url": "https://uscareers-medpace.icims.com/jobs/12954/entry-level-financial-analyst---revenue/job?hub=6&in_iframe=1"
   },
   {
-    "company": "Wild Cosmetics",
-    "title": "Junior Retail Designer",
-    "location": "London, United Kingdom",
+    "company": "Beamery",
+    "title": "Senior Data Scientist",
+    "location": "London, UK",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-16T13:34:38Z",
-    "apply_url": "https://careers.wearewild.com/jobs/8559507-junior-retail-designer"
+    "workplace_type": "hybrid",
+    "posted_at": "2026-10-18T17:08:43Z",
+    "apply_url": "https://jobs.ashbyhq.com/beamery/09782106-a132-437d-b771-d8e3443b9d17/application"
+  },
+  {
+    "company": "marshmallow",
+    "title": "Data Scientist (Credit) - Car Finance",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-10-09T15:31:08Z",
+    "apply_url": "https://jobs.ashbyhq.com/marshmallow/c316bf98-6f62-43be-914b-b96f486e08ce/application"
   },
   {
     "company": "Moffatt & Nichol",
@@ -979,15 +1452,37 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201609419647_1&source=CC2"
   },
   {
-    "company": "Equals Group PLC",
-    "title": "Senior Product Designer",
-    "location": "London, London, City of, United Kingdom",
+    "company": "Corcept Therapeutics",
+    "title": "Senior Manager/Associate Director, Product Complaints and Investigations",
+    "location": "Redwood City, California, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-07T19:23:03Z",
+    "apply_url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6219661004"
+  },
+  {
+    "company": "Samsonite",
+    "title": "Associate Product Manager",
+    "location": "Mansfield, MA, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-10-07T00:00:00Z",
+    "apply_url": "https://ekkf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/9430"
+  },
+  {
+    "company": "Autotrader",
+    "title": "Principal Data Scientist",
+    "location": "Manchester",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-10-07T00:00:00Z",
-    "apply_url": "https://equals.bamboohr.com/careers/81"
+    "posted_at": "2026-10-06T21:00:46Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/4999212101"
   },
   {
     "company": "Cambridge Consultants",
@@ -1001,15 +1496,26 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4965215101"
   },
   {
-    "company": "Quantcast",
-    "title": "Machine Learning Engineer",
-    "location": "London",
-    "country": "GB",
+    "company": "Alphatec Spine",
+    "title": "Sr. Associate Product Manager, Alignment & Surgical Planning",
+    "location": "Carlsbad, CA, US",
+    "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-09-29T11:07:44Z",
-    "apply_url": "https://jobs.ashbyhq.com/quantcast/c7c68a81-188a-463c-96b7-0bdfac6be655/application"
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-30T19:52:45Z",
+    "apply_url": "https://apply.workable.com/j/3C94966F8B"
+  },
+  {
+    "company": "Alphatec Spine",
+    "title": "Sr. Associate Product Manager, Mobile Platform",
+    "location": "Carlsbad, CA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-28T16:41:08Z",
+    "apply_url": "https://apply.workable.com/j/C4C7F90E95"
   },
   {
     "company": "Theodo",
@@ -1056,15 +1562,15 @@
     "apply_url": "https://qualcomm.eightfold.ai/careers/job/446717859953"
   },
   {
-    "company": "Prosus",
-    "title": "Senior Machine Learning Engineer, LLMs",
-    "location": "Amsterdam",
-    "country": "NL",
+    "company": "Coinbase",
+    "title": "Associate Product Manager Intern",
+    "location": "San Francisco, United States",
+    "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-09-15T14:26:25Z",
-    "apply_url": "https://jobs.ashbyhq.com/prosus/62b6f958-713f-4313-b73c-3b8202d9bbc8/application"
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-16T00:07:42Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/v9N3ax/jobs/associate-product-manager-intern_san-francisco_2yqszilu"
   },
   {
     "company": "InPost UK",
@@ -1078,15 +1584,37 @@
     "apply_url": "https://careers.inpost.co.uk/jobs/8286621-graduate-finance-business-analyst-edinburgh"
   },
   {
-    "company": "Linktree",
-    "title": "Staff Product Designer",
-    "location": "Melbourne, AUS",
-    "country": "AU",
+    "company": "Scopely",
+    "title": "Senior Associate Product Marketing Manager - Monopoly Go!",
+    "location": "Culver City, United States",
+    "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-08-06T21:07:28Z",
-    "apply_url": "https://jobs.gem.com/linktree/am9icG9zdDo11t85byNkvpDWz6HNiucB"
+    "workplace_type": "unknown",
+    "posted_at": "2026-08-03T09:20:10Z",
+    "apply_url": "https://careers.scopely.com/us/en/job/5375411008"
+  },
+  {
+    "company": "Overhead Door",
+    "title": "Associate Product Manager",
+    "location": "Mount Hope, OH, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-07-31T00:00:00Z",
+    "apply_url": "https://hcas.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4761"
+  },
+  {
+    "company": "Filevine",
+    "title": "Associate Product Manager - LOIS",
+    "location": "Salt Lake City, Utah",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-07-23T22:45:28Z",
+    "apply_url": "https://jobs.lever.co/filevine/ed65234c-4916-4adc-9c31-a41df8022e88/apply"
   },
   {
     "company": "Medpace, Inc.",
@@ -1100,81 +1628,26 @@
     "apply_url": "https://uscareers-medpace.icims.com/jobs/12560/clinical-data-coordinator---entry-level---biomedical-engineer-degree/job?hub=6&in_iframe=1"
   },
   {
-    "company": "Neara",
-    "title": "Staff Machine Learning Engineer (Platform), Australia-based, Full Relocation Provided",
-    "location": "London; France; Hong Kong; Singapore",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-07-14T05:16:50Z",
-    "apply_url": "https://jobs.ashbyhq.com/neara/f4a27471-b8c0-4331-ae01-aba5caab1703/application"
-  },
-  {
-    "company": "Diffractive Labs",
-    "title": "Research Engineer, Machine Learning",
+    "company": "Theodo",
+    "title": "Associate Product Manager - Technical Delivery",
     "location": "London",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "hybrid",
-    "posted_at": "2026-06-17T12:52:26Z",
-    "apply_url": "https://jobs.ashbyhq.com/DiffractiveLabs/f2cd4457-6f70-48f8-a747-dc2750fe46da/application"
+    "posted_at": "2026-07-03T15:12:37Z",
+    "apply_url": "https://jobs.lever.co/theodo/955c9cf4-a8eb-4df6-a5bc-1081a9ea5449/apply"
   },
   {
-    "company": "OSEDEA",
-    "title": "Senior Product Designer",
-    "location": "Montreal (EN)",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-05-12T14:49:43Z",
-    "apply_url": "https://jobs.lever.co/osedea/b6c554bb-e73d-4140-bfda-4a313a2ebe1f/apply"
-  },
-  {
-    "company": "SpAItial",
-    "title": "Machine Learning Systems & Infrastructure Engineer",
-    "location": "London; Munich",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-05-06T22:29:39Z",
-    "apply_url": "https://jobs.ashbyhq.com/spaitial/3ba04d10-3097-44f3-9058-003a747944d8/application"
-  },
-  {
-    "company": "SpAItial",
-    "title": "Machine Learning & Cloud Infra Engineer",
-    "location": "London; Munich",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-04-14T20:09:34Z",
-    "apply_url": "https://jobs.ashbyhq.com/spaitial/1cf5f91a-9f66-48a8-aaee-18a18349785d/application"
-  },
-  {
-    "company": "BeyondMath",
-    "title": "Machine Learning Engineer",
+    "company": "Kroo Bank Ltd",
+    "title": "Data Scientist",
     "location": "London",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-03-13T14:17:46Z",
-    "apply_url": "https://jobs.ashbyhq.com/beyondmath/3fe712b8-c4bc-4723-9fa7-a2a276d22c74/application"
-  },
-  {
-    "company": "Wypoon Technologies",
-    "title": "Machine Learning Engineer – Cloud | MLOps | GenAI (Relocation provided)",
-    "location": "Amsterdam",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2025-09-11T12:23:41Z",
-    "apply_url": "https://jobs.eu.lever.co/wypoon/aa414308-a028-4174-a649-af7f1370ea01/apply"
+    "workplace_type": "unknown",
+    "posted_at": "2026-06-19T00:00:00Z",
+    "apply_url": "https://apply.workable.com/j/697C1D0A62/apply"
   },
   {
     "company": "PwC (Nonpublic Postings)",
@@ -1188,17 +1661,6 @@
     "apply_url": "https://pwc.wd3.myworkdayjobs.com/nonpublic_postings/job/Dublin/Advisory-Graduate-Programme-2023-2024_283320WD-1"
   },
   {
-    "company": "MobSquad",
-    "title": "Machine Learning Engineer",
-    "location": "Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2020-06-02T23:38:41Z",
-    "apply_url": "https://mobsquad.io/join-team/?gh_jid=4095824002"
-  },
-  {
     "company": "PwC (Nonpublic Postings)",
     "title": "PwC Graduate profile set up",
     "location": "Dublin | Cork | Galway | Kilkenny | Limerick | Waterford | Wexford",
@@ -1210,15 +1672,26 @@
     "apply_url": "https://pwc.wd3.myworkdayjobs.com/nonpublic_postings/job/Dublin/PwC-Graduate-profile-set-up_66320WD"
   },
   {
-    "company": "Burberry",
-    "title": "Senior Digital Product Designer",
-    "location": "London, , GB",
-    "country": "GB",
+    "company": "Arthrex, Inc.",
+    "title": "Associate Product Manager, Imaging",
+    "location": "Naples, FL, US, 34108",
+    "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": null,
-    "apply_url": "https://burberrycareers.com/job/London-Senior-Digital-Product-Designer-Not/1460390000/"
+    "apply_url": "https://careers.arthrex.com/NorthAmerica/job/Naples-Associate-Product-Manager%2C-Imaging-FL-34108/1372879057/"
+  },
+  {
+    "company": "Arthrex, Inc.",
+    "title": "Product Manager, Associate - Arthroplasty",
+    "location": "Naples, FL, US, 34108",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.arthrex.com/NorthAmerica/job/Naples-Product-Manager%2C-Associate-Arthroplasty-FL-34108/1364325557/"
   },
   {
     "company": "ByteDance",
@@ -1241,6 +1714,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://huaweicanada.recruitee.com/o/co-op-engineer-machine-learning-and-ai-infrastructure/c/new"
+  },
+  {
+    "company": "Identity Digital",
+    "title": "Associate Product Manager",
+    "location": "Denver, CO, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply"
   },
   {
     "company": "Identity Digital",
@@ -1287,6 +1771,17 @@
     "apply_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Entry-Level-Voice-Data-Security-VDS-Engineer/46397"
   },
   {
+    "company": "LeydenJar Technologies",
+    "title": "Junior Electrolyte Scientist-Engineer",
+    "location": "Leiden, Zuid-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://leydenjar.recruitee.com/o/junior-electrolyte-scientist-engineer/c/new"
+  },
+  {
     "company": "Macintyre Hudson LLP",
     "title": "Corporate Finance Analyst ACA (Graduate Scheme)- April 2027 Start",
     "location": "London, ENG, GB, EC2Y 5AU",
@@ -1309,17 +1804,6 @@
     "apply_url": "https://careers.mha.co.uk/job/Thames-Valley-Valuations-Analyst-%28Graduate-Scheme%29-ACA-Thames-Valley-September-2027-ENG-SL6-3UD/1371358955/"
   },
   {
-    "company": "Monday Merch",
-    "title": "Junior Graphic Designer | Scale-up | Centre of Rotterdam",
-    "location": "Rotterdam, Zuid-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://mondaymerch.recruitee.com/o/junior-graphic-designer-scale-up-centre-of-rotterdam/c/new"
-  },
-  {
     "company": "NetApp, Inc.",
     "title": "NetApp Emerging Talent - Entry Level Software Engineer (Cloud)",
     "location": "San Jose, CA, US, 95128",
@@ -1340,6 +1824,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://jobs.netapp.com/job/San-Jose-NetApp-Emerging-Talent-Entry-Level-Software-Engineer-%28Systems%29-CA-95128/1451950100/"
+  },
+  {
+    "company": "Optics11",
+    "title": "Partial Discharge Data Scientist",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://optics11.recruitee.com/o/partial-discharge-data-scientist/c/new"
   },
   {
     "company": "TikTok",
@@ -1386,14 +1881,25 @@
     "apply_url": "https://lifeattiktok.com/search/7668663594419374341"
   },
   {
-    "company": "TS Imagine",
-    "title": "Junior Product Specialist - Risk Management and Portfolio Solutions",
-    "location": "Montréal, Québec, Canada",
-    "country": "CA",
+    "company": "Tyler Technologies",
+    "title": "Associate Product Manager",
+    "location": "United States",
+    "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": null,
-    "apply_url": "https://tsimagine.hire.trakstar.com/jobs/fk0p8gt/"
+    "apply_url": "https://jobs.jobvite.com/tylertech/job/odU7Afwy/apply"
+  },
+  {
+    "company": "Tyler Technologies",
+    "title": "Associate Product Manager, Payments",
+    "location": "Overland Park, Kansas, Troy, Michigan",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.jobvite.com/tylertech/job/odbuAfwc/apply"
   }
 ]
