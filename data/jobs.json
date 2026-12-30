@@ -286,17 +286,6 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/YOZOZ7/jobs/ixl-associate-product-manager_san-mateo-ca_kiwbrxhw"
   },
   {
-    "company": "Wealthsimple Technologies",
-    "title": "Senior Data Scientist, Banking Data",
-    "location": "Remote (Canada)",
-    "country": "CA",
-    "salary": "CAD 154,400–193,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-13T19:48:04Z",
-    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892/application"
-  },
-  {
     "company": "IXL Learning",
     "title": "Associate Product Manager (New Graduate)",
     "location": "San Mateo, CA, United States",
@@ -682,17 +671,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/AdlerAllan1/744000168766870-seasonal-graduate-ecologist?oga=true"
   },
   {
-    "company": "NYX LLC",
-    "title": "Network Analyst",
-    "location": "New Albany Indiana",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-23T15:15:58Z",
-    "apply_url": "https://nyx.pinpointhq.com/en/postings/42fd9547-bc6b-4012-8009-d598453e084b"
-  },
-  {
     "company": "Autotrader",
     "title": "Data Scientist",
     "location": "Manchester",
@@ -746,28 +724,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T13:50:41Z",
     "apply_url": "https://apply.workable.com/j/2D2E2CF727"
-  },
-  {
-    "company": "Datenna BV",
-    "title": "Senior OSINT Data Analyst",
-    "location": "Eindhoven, Noord-Brabant, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T13:06:41Z",
-    "apply_url": "https://jobs.datenna.com/o/senior-osint-data-analyst-3/c/new"
-  },
-  {
-    "company": "TEKenable",
-    "title": "Microsoft Senior Business Analyst - Client workshops",
-    "location": "Dublin, County Dublin, IE",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T12:52:33Z",
-    "apply_url": "https://apply.workable.com/j/7D5FEDA256"
   },
   {
     "company": "Sibylline Ltd",
@@ -966,6 +922,28 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-18T18:25:31Z",
     "apply_url": "https://ats.rippling.com/shipium/jobs/1944d584-7084-4e3a-9bfb-74d83c62a46c"
+  },
+  {
+    "company": "The Brattle Group",
+    "title": "Research Analyst - International Arbitration (Accounting)- London",
+    "location": "London, England, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T16:44:41Z",
+    "apply_url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4765611005"
+  },
+  {
+    "company": "Massive Rocket",
+    "title": "Senior CRM Data Analyst",
+    "location": "Anywhere in Europe",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-18T07:36:19Z",
+    "apply_url": "https://jobs.lever.co/massive-rocket/af5bf38c-e6f8-4898-b986-bfcd852fc443/apply"
   },
   {
     "company": "Embedding VC",
@@ -1694,17 +1672,6 @@
     "apply_url": "https://jobs.ashbyhq.com/beamery/09782106-a132-437d-b771-d8e3443b9d17/application"
   },
   {
-    "company": "marshmallow",
-    "title": "Data Scientist (Credit) - Car Finance",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-09T15:31:08Z",
-    "apply_url": "https://jobs.ashbyhq.com/marshmallow/c316bf98-6f62-43be-914b-b96f486e08ce/application"
-  },
-  {
     "company": "Moffatt & Nichol",
     "title": "Coastal Engineer – Entry to Jr level",
     "location": "Oakland, CA, US; Walnut Creek, CA, US",
@@ -1824,6 +1791,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-09-22T13:27:44Z",
     "apply_url": "https://jobs.ashbyhq.com/options-it/74e9993d-65d5-402e-81e2-f2bd94fb4af0/application"
+  },
+  {
+    "company": "Lead Forensics",
+    "title": "Senior Data Scientist",
+    "location": "Portsmouth",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-09-21T11:54:53Z",
+    "apply_url": "https://jobs.ashbyhq.com/lead-forensics/6563a215-a51d-4429-a58e-07658abbc539/application"
   },
   {
     "company": "Qualcomm",
@@ -1991,6 +1969,17 @@
     "apply_url": "https://apply.workable.com/j/697C1D0A62/apply"
   },
   {
+    "company": "Polarsteps",
+    "title": "Growth Data Scientist",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-04-03T10:56:09Z",
+    "apply_url": "https://jobs.ashbyhq.com/polarsteps/b31dfe4d-d4f1-45fa-8c86-61697142ffe9/application"
+  },
+  {
     "company": "Optiver",
     "title": "Expressions of Interest - Graduate Software Developer 2027",
     "location": "Sydney, Australia",
@@ -2077,6 +2066,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careers.pageuppeople.com/434/caw/en/job/1006678/graduate-engineer-electrical"
+  },
+  {
+    "company": "Delta Capita",
+    "title": "EMEA Business Analyst - Senior Consultant",
+    "location": "London, Greater London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careersdeltacapita.recruitee.com/o/emea-business-analyst-senior-consultant/c/new"
   },
   {
     "company": "Huawei Technologies Canada Co., Ltd.",
