@@ -99,6 +99,17 @@
     "apply_url": "https://careers.uab-online.com/o/maritime-product-builder-product-owner-analyst-1/c/new"
   },
   {
+    "company": "Sophos",
+    "title": "Threat Intelligence Analyst",
+    "location": "Canada",
+    "country": "CA",
+    "salary": "CAD 107,000–179,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-15T02:02:08Z",
+    "apply_url": "https://jobs.ashbyhq.com/sophos/e5c6f4a3-6b65-45d3-bf34-2f33d31267a2/application"
+  },
+  {
     "company": "fal",
     "title": "Senior Data Scientist, Growth (Acquisition)",
     "location": "San Francisco",
@@ -154,6 +165,17 @@
     "apply_url": "https://jobs.ashbyhq.com/beamery/5ce07b84-9eff-40a1-98c9-19bec35dd95e/application"
   },
   {
+    "company": "Lawhive",
+    "title": "Senior Data Analyst, Product",
+    "location": "London",
+    "country": "GB",
+    "salary": "GBP 80,000–100,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-01T08:55:29Z",
+    "apply_url": "https://jobs.ashbyhq.com/lawhive/8eb5a0ba-6477-45ff-af70-d254b6dbabbe/application"
+  },
+  {
     "company": "Wealthsimple Technologies",
     "title": "Senior Data Scientist, Banking Data",
     "location": "Remote (Canada)",
@@ -207,6 +229,39 @@
     "workplace_type": "hybrid",
     "posted_at": "2025-11-20T16:06:55Z",
     "apply_url": "https://jobs.lever.co/ekimetrics/d9d64766-3d42-4ba9-94d4-f74cdaf20065/apply"
+  },
+  {
+    "company": "Low Carbon Contracts Company",
+    "title": "Service Analyst",
+    "location": "Birmingham, England, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-31T11:43:49Z",
+    "apply_url": "https://careers.lowcarboncontracts.uk/en/postings/a95729f7-b59c-447e-b4d3-48f680d9a44e"
+  },
+  {
+    "company": "TRUECar, Inc.",
+    "title": "Senior Analyst",
+    "location": "Hybrid (Los Angeles, CA or Austin, TX)",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-30T21:26:58Z",
+    "apply_url": "https://ats.rippling.com/truecar/jobs/b9ea026b-3653-41ad-a44b-105ee28aec0f"
+  },
+  {
+    "company": "Artemis Consulting",
+    "title": "SR Financial Management Analyst/Consultant",
+    "location": "Arlington, VA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-30T18:14:19Z",
+    "apply_url": "https://ats.rippling.com/artemis-careers/jobs/d40c6d78-17dd-4c40-bb94-03c446dee6d9"
   },
   {
     "company": "Hackajob Ltd",
@@ -306,61 +361,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-28T00:00:00Z",
     "apply_url": "https://dnn.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Nationwide/job/5963"
-  },
-  {
-    "company": "Vodafone",
-    "title": "VodafoneThree - Senior Finance Analyst",
-    "location": "Newbury, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-24T16:13:44Z",
-    "apply_url": "https://vodafone.eightfold.ai/careers/job/563018698293635"
-  },
-  {
-    "company": "British Council",
-    "title": "FP&A Business Analyst",
-    "location": "GB; London, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-24T15:29:49Z",
-    "apply_url": "https://britishcouncil.eightfold.ai/careers/job/563705893451970"
-  },
-  {
-    "company": "Vodafone",
-    "title": "VodafoneThree Graduate Finance Programme - Customer & Commercial Analytics",
-    "location": "Newbury, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-24T14:36:22Z",
-    "apply_url": "https://vodafone.eightfold.ai/careers/job/563018698281017"
-  },
-  {
-    "company": "Vodafone",
-    "title": "VodafoneThree Graduate Finance Programme - Core Finance",
-    "location": "Newbury, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-24T14:31:05Z",
-    "apply_url": "https://vodafone.eightfold.ai/careers/job/563018698278837"
-  },
-  {
-    "company": "Mayborn UK Limited",
-    "title": "eCommerce Business Intelligence Analyst",
-    "location": "Newcastle upon Tyne, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T13:46:52Z",
-    "apply_url": "https://jobs.mayborngroup.com/jobs/8944949-ecommerce-business-intelligence-analyst"
   },
   {
     "company": "Trengo",
@@ -737,17 +737,6 @@
     "apply_url": "https://secure.dc4.pageuppeople.com/apply/884/gateway/default.aspx?c=apply&lJobID=561184&lJobSourceTypeID=796&sLanguage=en-us"
   },
   {
-    "company": "Sophos",
-    "title": "Threat Intelligence Analyst",
-    "location": "United Kingdom; Romania",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-16T15:57:04Z",
-    "apply_url": "https://jobs.ashbyhq.com/sophos/2e7b6d8e-4f7d-40c7-a0d7-d4db6283df85/application"
-  },
-  {
     "company": "Royal Bank of Canada",
     "title": "Data Scientist, Global AML Transaction Monitoring",
     "location": "TORONTO, Ontario, Canada",
@@ -768,6 +757,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-15T14:45:39Z",
     "apply_url": "https://jobs.ashbyhq.com/carwow/94231b77-a1b9-445b-8a8e-5c79e59910cf/application"
+  },
+  {
+    "company": "Pay.UK",
+    "title": "Operational Resilience Analyst - 1st Line",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T11:14:27Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/payuk/jobs/5078997101"
   },
   {
     "company": "Bank of England",
@@ -1131,17 +1131,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-09T17:30:12Z",
     "apply_url": "https://jobs.ashbyhq.com/relay/d131d425-d96a-4331-9c16-5deecff3e151/application"
-  },
-  {
-    "company": "Relay Technologies",
-    "title": "Staff Product Analyst, Driver Supply",
-    "location": "London - Hybrid",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-09T17:29:03Z",
-    "apply_url": "https://jobs.ashbyhq.com/relay/d643918b-54e7-4ece-bea7-23080c65855b/application"
   },
   {
     "company": "Buttermilk",
