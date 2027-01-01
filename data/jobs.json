@@ -627,17 +627,6 @@
     "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194773"
   },
   {
-    "company": "WaterAid",
-    "title": "Junior Analyst",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "apply_url": "https://apply.workable.com/j/1C8319D166/apply"
-  },
-  {
     "company": "The MISSION Group",
     "title": "Junior Digital Creative Designer",
     "location": "Belfast, United Kingdom",
@@ -900,6 +889,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-22T17:09:35Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5014008101"
+  },
+  {
+    "company": "Medpace, Inc.",
+    "title": "Entry-Level Financial Analyst - Revenue",
+    "location": "United States-OH-Cincinnati | United States-OH-Cincinnati",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-19T14:24:00Z",
+    "apply_url": "https://uscareers-medpace.icims.com/jobs/12954/entry-level-financial-analyst---revenue/job?hub=6&in_iframe=1"
   },
   {
     "company": "Wild Cosmetics",
