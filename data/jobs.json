@@ -22,17 +22,6 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0c9f641e-95e5-4a64-a2e2-3498c74eb084&ccId=19000101_000001&lang=en_US&jobId=9201908038869_12&source=CC2"
   },
   {
-    "company": "Rogue Credit Union",
-    "title": "Senior Business Intelligence Analyst",
-    "location": "South Medford Plaza, Medford, OR, US; Remote FL, FL, US; Remote OR, OR, US; Remote VA, VA, US; Remote ID, ID, US; Remote CA; Remote NV, NV, US; Remote TX, TX, US",
-    "country": "US",
-    "salary": "USD 93,737.59–117,171.99/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T22:58:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=51c37692-2a31-4483-9a40-7d4bf5fe276f&ccId=19000101_000001&lang=en_US&jobId=9202989308578_8&source=CC2"
-  },
-  {
     "company": "Guy's & St Thomas' Foundation",
     "title": "Business and Process Analyst",
     "location": "London, Hybrid",
@@ -748,6 +737,17 @@
     "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000190265"
   },
   {
+    "company": "lemonade",
+    "title": "Senior Actuarial Analyst",
+    "location": "EU",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T15:34:47Z",
+    "apply_url": "https://jobs.ashbyhq.com/Lemonade/5f7aa5d9-129a-47cc-8fe2-aa7223bc7148/application?embed=js"
+  },
+  {
     "company": "Carwow",
     "title": "Business Analyst, RevOps",
     "location": "London; Porto",
@@ -944,17 +944,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-02T05:00:00Z",
     "apply_url": "https://careers-kingfisher2.icims.com/jobs/167626/junior-product-lead---hand-tools-%26-workshop-equipment/job?in_iframe=1"
-  },
-  {
-    "company": "BioMar",
-    "title": "Junior Formulator (Product Control)",
-    "location": "BioMar Australia Wesley Vale",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-01T00:00:00Z",
-    "apply_url": "https://biomarpeople.wd3.myworkdayjobs.com/biomar/job/BioMar-Australia-Wesley-Vale/Junior-Formulator--Product-Control-_R4559-1"
   },
   {
     "company": "Booz Allen Hamilton",
