@@ -22,28 +22,6 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0c9f641e-95e5-4a64-a2e2-3498c74eb084&ccId=19000101_000001&lang=en_US&jobId=9201908038869_12&source=CC2"
   },
   {
-    "company": "Guy's & St Thomas' Foundation",
-    "title": "Business and Process Analyst",
-    "location": "London, Hybrid",
-    "country": "GB",
-    "salary": "GBP 50,000",
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-23T17:22:38Z",
-    "apply_url": "https://gsttfoundation.pinpointhq.com/en/postings/9c718c34-7a59-414e-bdd7-6404ff6ccd92"
-  },
-  {
-    "company": "Smithsonian Institution",
-    "title": "Data Scientist, IS-1560-12",
-    "location": "Front Royal, VA",
-    "country": "US",
-    "salary": "USD 102,415–133,142",
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-22T19:40:37Z",
-    "apply_url": "https://trustcareers.si.edu/en/postings/84ea59bb-92d2-4ff6-a2e2-b0af82269c9e"
-  },
-  {
     "company": "Embedding VC",
     "title": "Senior Product Designer — Workspace & Collaboration",
     "location": "San Carlos, CA",
@@ -99,15 +77,26 @@
     "apply_url": "https://jobs.ashbyhq.com/sophos/e5c6f4a3-6b65-45d3-bf34-2f33d31267a2/application"
   },
   {
-    "company": "fal",
-    "title": "Senior Data Scientist, Growth (Acquisition)",
-    "location": "San Francisco",
-    "country": "US",
-    "salary": "USD 190,000–230,000/year",
-    "visa_status": "stated_yes",
+    "company": "Workday",
+    "title": "Principle Machine Learning Engineer",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": "EUR 116,000–174,000/year",
+    "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:04:04Z",
-    "apply_url": "https://jobs.ashbyhq.com/fal-ai/acdc7a13-1b96-4b7c-9764-22b3c14e5014/application"
+    "posted_at": "2026-12-15T00:24:29Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/principle-machine-learning-engineer_ie_xiav2o4l"
+  },
+  {
+    "company": "Workday",
+    "title": "Senior Machine Learning Engineer",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": "EUR 96,000–144,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:24:26Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/senior-machine-learning-engineer_ie_m2nvlk7a"
   },
   {
     "company": "Motorola Solutions",
@@ -119,6 +108,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-11T00:13:20Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/3FaMvc/jobs/entry-level-software-engineer_us_rakvtp7u"
+  },
+  {
+    "company": "Curinos",
+    "title": "Staff Machine Learning Engineer",
+    "location": "Toronto, ON, CA",
+    "country": "CA",
+    "salary": "CAD 130,000–180,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-10T03:13:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d6d36b1-bedf-4c57-88e7-3817e50bbf21&ccId=19000101_000001&lang=en_US&jobId=9202700962799_105&source=CC2"
   },
   {
     "company": "Infinite Lambda",
@@ -143,17 +143,6 @@
     "apply_url": "https://auxhealth.applytojob.com/apply/jobs/details/KYy05iQVBI"
   },
   {
-    "company": "Beamery",
-    "title": "Data Scientist",
-    "location": "London, UK",
-    "country": "GB",
-    "salary": "GBP 55,000–65,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-01T21:27:03Z",
-    "apply_url": "https://jobs.ashbyhq.com/beamery/5ce07b84-9eff-40a1-98c9-19bec35dd95e/application"
-  },
-  {
     "company": "Lawhive",
     "title": "Senior Data Analyst, Product",
     "location": "London",
@@ -163,17 +152,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-01T08:55:29Z",
     "apply_url": "https://jobs.ashbyhq.com/lawhive/8eb5a0ba-6477-45ff-af70-d254b6dbabbe/application"
-  },
-  {
-    "company": "Wealthsimple Technologies",
-    "title": "Senior Data Scientist, Banking Data",
-    "location": "Remote (Canada)",
-    "country": "CA",
-    "salary": "CAD 154,400–193,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-13T19:48:04Z",
-    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892/application"
   },
   {
     "company": "fispan",
@@ -207,17 +185,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-06-08T23:21:54Z",
     "apply_url": "https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d/application"
-  },
-  {
-    "company": "Ekimetrics",
-    "title": "Junior Business Scientist, Data Science and Marketing Effectiveness",
-    "location": "New York",
-    "country": "US",
-    "salary": "USD 75,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2025-11-20T16:06:55Z",
-    "apply_url": "https://jobs.lever.co/ekimetrics/d9d64766-3d42-4ba9-94d4-f74cdaf20065/apply"
   },
   {
     "company": "Low Carbon Contracts Company",
@@ -254,28 +221,6 @@
   },
   {
     "company": "Hackajob Ltd",
-    "title": "Data Scientist",
-    "location": "South West London, London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-29T15:04:52Z",
-    "apply_url": "https://www.adzuna.co.uk/jobs/details/6024566221?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "Hackajob Ltd",
-    "title": "Junior Data Engineer",
-    "location": "South West London, London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-29T15:04:52Z",
-    "apply_url": "https://www.adzuna.co.uk/jobs/details/6024566202?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "Hackajob Ltd",
     "title": "Senior Business Analyst",
     "location": "Glasgow, Scotland",
     "country": "GB",
@@ -287,14 +232,14 @@
   },
   {
     "company": "Hackajob Ltd",
-    "title": "Principal Data Scientist",
+    "title": "Lead Machine Learning Engineer",
     "location": "South West London, London",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-29T15:04:51Z",
-    "apply_url": "https://www.adzuna.co.uk/jobs/details/6024566178?utm_medium=api&utm_source=fdc573a8"
+    "posted_at": "2026-12-29T15:04:46Z",
+    "apply_url": "https://www.adzuna.co.uk/jobs/details/6024566019?utm_medium=api&utm_source=fdc573a8"
   },
   {
     "company": "Funding Circle",
@@ -374,28 +319,6 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/5088532101"
   },
   {
-    "company": "AstraZeneca",
-    "title": "Applied AI Data Scientist",
-    "location": "Australia – New South Wales",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T00:00:00Z",
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/careers/job/Australia--New-South-Wales/Applied-AI-Data-Scientist_R-267209"
-  },
-  {
-    "company": "Rentspree",
-    "title": "Staff Product Designer",
-    "location": "Seattle, WA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T17:48:16Z",
-    "apply_url": "https://ats.rippling.com/rentspree/jobs/5eaa9538-e740-402e-bae6-fa00c30f432e"
-  },
-  {
     "company": "Greene King",
     "title": "Investment Planning Analyst",
     "location": "Burton-on-Trent, Staffordshire, gb",
@@ -427,17 +350,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-23T15:27:47Z",
     "apply_url": "https://jobs.smartrecruiters.com/AdlerAllan1/744000168766870-seasonal-graduate-ecologist?oga=true"
-  },
-  {
-    "company": "Autotrader",
-    "title": "Data Scientist",
-    "location": "Manchester",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T14:45:57Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/5088122101"
   },
   {
     "company": "Primark",
@@ -495,17 +407,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000168722181-embedded-psoc-analyst?oga=true"
   },
   {
-    "company": "Travel Counsellors",
-    "title": "Senior Data & AI Scientist",
-    "location": "Manchester, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T11:15:13Z",
-    "apply_url": "https://careers.travelcounsellors.com/jobs/8939981-senior-data-ai-scientist"
-  },
-  {
     "company": "MedHealth",
     "title": "Graduate Program - Rehabilitation Consultant - Occupational Therapist or Exercise Physiologist",
     "location": "Osborne Park, WA, au",
@@ -517,17 +418,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/MedHealth3/744000168631069-graduate-program-rehabilitation-consultant-occupational-therapist-or-exercise-physiologist?oga=true"
   },
   {
-    "company": "Vodafone",
-    "title": "VodafoneThree 2027 Level 6 Data Scientist Apprenticeship",
-    "location": "GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-22T10:01:29Z",
-    "apply_url": "https://vodafone.eightfold.ai/careers/job/563018698590887"
-  },
-  {
     "company": "Plum Fintech",
     "title": "Staff Product Designer",
     "location": "London",
@@ -537,17 +427,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-22T00:00:00Z",
     "apply_url": "https://apply.workable.com/j/CEC44F78AE/apply"
-  },
-  {
-    "company": "Energy Aspects",
-    "title": "Data Scientist",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-21T10:26:56Z",
-    "apply_url": "https://careers.energyaspects.com/en/postings/4749d984-78fc-4e40-b562-724e8b559b06"
   },
   {
     "company": "Portsmouth Hospitals University NHS Trust",
@@ -594,26 +473,15 @@
     "apply_url": "https://apply.workable.com/j/03EF400931/apply"
   },
   {
-    "company": "Scottish Funding Council",
-    "title": "Senior Data Scientist (Grade E3)",
-    "location": "Edinburgh - Hybrid",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-18T19:01:33Z",
-    "apply_url": "https://jobs.sfc.ac.uk/en/postings/67aa91be-4397-4325-8e7b-3b597f76cd7f"
-  },
-  {
-    "company": "Shipium",
-    "title": "Senior Data Scientist",
-    "location": "Seattle, WA",
+    "company": "ELLKAY",
+    "title": "Staff Machine Learning Engineer - Agentic AI",
+    "location": "US",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-18T18:25:31Z",
-    "apply_url": "https://ats.rippling.com/shipium/jobs/1944d584-7084-4e3a-9bfb-74d83c62a46c"
+    "posted_at": "2026-12-19T02:46:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5154a6eb-14d1-4663-b31c-c91a4fc4a51a&ccId=9200096284196_2&lang=en_US&jobId=9201860144978_1&source=CC2"
   },
   {
     "company": "The Brattle Group",
@@ -649,17 +517,6 @@
     "apply_url": "https://jobs.lever.co/massive-rocket/af5bf38c-e6f8-4898-b986-bfcd852fc443/apply"
   },
   {
-    "company": "Prachub",
-    "title": "Junior Data Scientist",
-    "location": "San Francisco",
-    "country": "US",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-18T00:56:58Z",
-    "apply_url": "https://wellfound.com/jobs/5375029-junior-data-scientist"
-  },
-  {
     "company": "Nesta",
     "title": "Senior Analyst - A Fairer Start",
     "location": "London, Blackfriars",
@@ -693,17 +550,6 @@
     "apply_url": "https://jobs.lever.co/kasada/19ead0a4-0e1c-4fd4-ab03-dbb758acd058/apply"
   },
   {
-    "company": "Royal Bank of Canada",
-    "title": "2027 CFO, Summer AI & Data Scientist Intern (12 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-17T00:00:00Z",
-    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194718"
-  },
-  {
     "company": "Replimune",
     "title": "Senior QC Analyst",
     "location": "Milton Park",
@@ -724,17 +570,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-16T16:00:00Z",
     "apply_url": "https://secure.dc4.pageuppeople.com/apply/884/gateway/default.aspx?c=apply&lJobID=561184&lJobSourceTypeID=796&sLanguage=en-us"
-  },
-  {
-    "company": "Royal Bank of Canada",
-    "title": "Data Scientist, Global AML Transaction Monitoring",
-    "location": "TORONTO, Ontario, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T00:00:00Z",
-    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000190265"
   },
   {
     "company": "lemonade",
@@ -770,17 +605,6 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/payuk/jobs/5078997101"
   },
   {
-    "company": "Bank of England",
-    "title": "Data Scientist in Reporting, Disclosure and Data Strategy - Prudential Policy",
-    "location": "Leeds, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:00:00Z",
-    "apply_url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/3088"
-  },
-  {
     "company": "Akeneo",
     "title": "Senior Product Designer",
     "location": "London, United Kingdom",
@@ -790,17 +614,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T16:32:38Z",
     "apply_url": "https://careers.akeneo.com/jobs/8885102-senior-product-designer"
-  },
-  {
-    "company": "BRP",
-    "title": "Data Scientist, Customer Analytics",
-    "location": "Sherbrooke, CA-Quebec, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "apply_url": "https://careers.brp.com/global/en/job/37487"
   },
   {
     "company": "Royal Bank of Canada",
@@ -814,26 +627,15 @@
     "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194773"
   },
   {
-    "company": "Royal Bank of Canada",
-    "title": "2027 Summer - ECCO, Data Scientist Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "country": "CA",
+    "company": "WaterAid",
+    "title": "Junior Analyst",
+    "location": "London",
+    "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T00:00:00Z",
-    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194133"
-  },
-  {
-    "company": "DeVry Greenhouses",
-    "title": "Junior Data Analyst",
-    "location": "Chilliwack, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-11T17:26:53Z",
-    "apply_url": "https://careers.devrygreenhouses.com/jobs/758088-junior-data-analyst"
+    "apply_url": "https://apply.workable.com/j/1C8319D166/apply"
   },
   {
     "company": "The MISSION Group",
@@ -847,17 +649,6 @@
     "apply_url": "https://careers.krowgroup.com/jobs/8874350-junior-digital-creative-designer"
   },
   {
-    "company": "Optima Partners",
-    "title": "Senior/Lead Health Data Scientist – Statistical Genetics",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-11T09:32:32Z",
-    "apply_url": "https://careers.optimapartners.co.uk/jobs/8871385-senior-lead-health-data-scientist-statistical-genetics"
-  },
-  {
     "company": "Vortexa",
     "title": "Graduate Energy Market Analyst - September 2027 Start",
     "location": "London, United Kingdom",
@@ -867,17 +658,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-11T00:00:39Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/zoe2sY/jobs/graduate-energy-market-analyst-september-2027-start_london_plwdcz4y"
-  },
-  {
-    "company": "Neara",
-    "title": "Product Data Scientist",
-    "location": "Australia Remote",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-10T04:16:32Z",
-    "apply_url": "https://jobs.ashbyhq.com/neara/60d79092-d72f-458b-9eff-73ab9b4adc85/application"
   },
   {
     "company": "Clearwater Analytics",
@@ -946,17 +726,6 @@
     "apply_url": "https://careers-kingfisher2.icims.com/jobs/167626/junior-product-lead---hand-tools-%26-workshop-equipment/job?in_iframe=1"
   },
   {
-    "company": "Booz Allen Hamilton",
-    "title": "Data Scientist, Junior",
-    "location": "Stafford, VA | Quantico, VA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-01T00:00:00Z",
-    "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560"
-  },
-  {
     "company": "Moffatt & Nichol",
     "title": "Engineer Diver (Structural Focus) – Entry / Junior Level",
     "location": "New York, New York, NY, US",
@@ -966,17 +735,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-30T21:17:00Z",
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201525915352_1&source=CC2"
-  },
-  {
-    "company": "Kroo Bank Ltd",
-    "title": "Junior Data Protection Analyst",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-30T00:00:00Z",
-    "apply_url": "https://apply.workable.com/j/E378300E5B/apply"
   },
   {
     "company": "EDC Engineering Design Consultants LTD.",
@@ -1010,17 +768,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-19T14:37:24Z",
     "apply_url": "https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093"
-  },
-  {
-    "company": "Genomics",
-    "title": "Scientist - Phenotypic Data",
-    "location": "London; Oxford; Research Triangle Park",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-11-19T13:38:57Z",
-    "apply_url": "https://jobs.ashbyhq.com/genomics/e7bdfb22-5f35-4f0b-80f8-1df2a77b5d36/application"
   },
   {
     "company": "KOHO Financial",
@@ -1067,6 +814,17 @@
     "apply_url": "https://doctify.teamtailor.com/jobs/8750023-senior-product-designer"
   },
   {
+    "company": "Prosus",
+    "title": "Senior Machine Learning Engineer, Evals",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-16T15:21:13Z",
+    "apply_url": "https://jobs.ashbyhq.com/prosus/5a1479d7-121a-4862-9dab-e27a709e0751/application"
+  },
+  {
     "company": "Team Creation Limited",
     "title": "Product Data Analyst",
     "location": "London",
@@ -1098,17 +856,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-10T00:00:00Z",
     "apply_url": "https://pwc.wd3.myworkdayjobs.com/nonpublic_postings/job/Cork/XMLNAME-2027-Assurance-Graduate-Programme---Cork_755775WD"
-  },
-  {
-    "company": "BIS Safety Software",
-    "title": "Junior Data Analyst",
-    "location": "Sherwood Park, Alberta",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-11-09T21:40:55Z",
-    "apply_url": "https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b/apply"
   },
   {
     "company": "Relay Technologies",
@@ -1144,17 +891,6 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201620584357_1&source=CC2"
   },
   {
-    "company": "Liberis Ltd",
-    "title": "Junior Data Scientist",
-    "location": "London, England, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-26T00:22:06Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/jVcMpo/jobs/junior-data-scientist_london"
-  },
-  {
     "company": "Cambridge Consultants",
     "title": "Graduate Technology Strategy Analyst, Physical Sciences / Engineering (2027 start)",
     "location": "United Kingdom",
@@ -1166,39 +902,6 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5014008101"
   },
   {
-    "company": "Prolific Academic Ltd",
-    "title": "Data Scientist - Research Participants - United Kingdom",
-    "location": "Remote; United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-10-19T15:44:01Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5015879101"
-  },
-  {
-    "company": "Medpace, Inc.",
-    "title": "Entry-Level Financial Analyst - Revenue",
-    "location": "United States-OH-Cincinnati | United States-OH-Cincinnati",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-19T14:24:00Z",
-    "apply_url": "https://uscareers-medpace.icims.com/jobs/12954/entry-level-financial-analyst---revenue/job?hub=6&in_iframe=1"
-  },
-  {
-    "company": "Beamery",
-    "title": "Senior Data Scientist",
-    "location": "London, UK",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-18T17:08:43Z",
-    "apply_url": "https://jobs.ashbyhq.com/beamery/09782106-a132-437d-b771-d8e3443b9d17/application"
-  },
-  {
     "company": "Wild Cosmetics",
     "title": "Junior Retail Designer",
     "location": "London, United Kingdom",
@@ -1208,17 +911,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-16T13:34:38Z",
     "apply_url": "https://careers.wearewild.com/jobs/8559507-junior-retail-designer"
-  },
-  {
-    "company": "marshmallow",
-    "title": "Data Scientist (Credit) - Car Finance",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-09T15:31:08Z",
-    "apply_url": "https://jobs.ashbyhq.com/marshmallow/c316bf98-6f62-43be-914b-b96f486e08ce/application"
   },
   {
     "company": "Moffatt & Nichol",
@@ -1254,17 +946,6 @@
     "apply_url": "https://equals.bamboohr.com/careers/81"
   },
   {
-    "company": "Autotrader",
-    "title": "Principal Data Scientist",
-    "location": "Manchester",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-06T21:00:46Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/4999212101"
-  },
-  {
     "company": "Harmony Fire",
     "title": "Junior M&E Designer",
     "location": "London",
@@ -1285,6 +966,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-01T08:49:16Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4965215101"
+  },
+  {
+    "company": "Quantcast",
+    "title": "Machine Learning Engineer",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-09-29T11:07:44Z",
+    "apply_url": "https://jobs.ashbyhq.com/quantcast/c7c68a81-188a-463c-96b7-0bdfac6be655/application"
   },
   {
     "company": "Theodo",
@@ -1331,6 +1023,17 @@
     "apply_url": "https://qualcomm.eightfold.ai/careers/job/446717859953"
   },
   {
+    "company": "Prosus",
+    "title": "Senior Machine Learning Engineer, LLMs",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-09-15T14:26:25Z",
+    "apply_url": "https://jobs.ashbyhq.com/prosus/62b6f958-713f-4313-b73c-3b8202d9bbc8/application"
+  },
+  {
     "company": "InPost UK",
     "title": "Graduate - Finance Business Analyst (Edinburgh)",
     "location": "Edinburgh, United Kingdom",
@@ -1375,6 +1078,17 @@
     "apply_url": "https://uscareers-medpace.icims.com/jobs/12560/clinical-data-coordinator---entry-level---biomedical-engineer-degree/job?hub=6&in_iframe=1"
   },
   {
+    "company": "Neara",
+    "title": "Staff Machine Learning Engineer (Platform), Australia-based, Full Relocation Provided",
+    "location": "London; France; Hong Kong; Singapore",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-07-14T05:16:50Z",
+    "apply_url": "https://jobs.ashbyhq.com/neara/f4a27471-b8c0-4331-ae01-aba5caab1703/application"
+  },
+  {
     "company": "Olsson",
     "title": "Entry-Level Civil Engineer - Data Center",
     "location": "Des Moines, IA; Lincoln, NE; Omaha, NE; Phoenix, AZ",
@@ -1386,15 +1100,15 @@
     "apply_url": "https://job-boards.greenhouse.io/olsson/jobs/5275707008"
   },
   {
-    "company": "Kroo Bank Ltd",
-    "title": "Data Scientist",
+    "company": "Diffractive Labs",
+    "title": "Research Engineer, Machine Learning",
     "location": "London",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-06-19T00:00:00Z",
-    "apply_url": "https://apply.workable.com/j/697C1D0A62/apply"
+    "workplace_type": "hybrid",
+    "posted_at": "2026-06-17T12:52:26Z",
+    "apply_url": "https://jobs.ashbyhq.com/DiffractiveLabs/f2cd4457-6f70-48f8-a747-dc2750fe46da/application"
   },
   {
     "company": "OSEDEA",
@@ -1408,6 +1122,50 @@
     "apply_url": "https://jobs.lever.co/osedea/b6c554bb-e73d-4140-bfda-4a313a2ebe1f/apply"
   },
   {
+    "company": "BeyondMath",
+    "title": "Machine Learning Engineer",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-03-13T14:17:46Z",
+    "apply_url": "https://jobs.ashbyhq.com/beyondmath/3fe712b8-c4bc-4723-9fa7-a2a276d22c74/application"
+  },
+  {
+    "company": "Hiverge Ltd",
+    "title": "Machine Learning Engineer Intern",
+    "location": "Cambridge",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2025-12-03T10:59:18Z",
+    "apply_url": "https://jobs.ashbyhq.com/hiverge/ea6edea4-5216-4cdc-b368-909ba91c78a3/application"
+  },
+  {
+    "company": "Hiverge Ltd",
+    "title": "Machine Learning Engineer",
+    "location": "Cambridge",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2025-09-24T17:44:37Z",
+    "apply_url": "https://jobs.ashbyhq.com/hiverge/e9e24f66-f50c-40bd-b262-f453318c4041/application"
+  },
+  {
+    "company": "Wypoon Technologies",
+    "title": "Machine Learning Engineer – Cloud | MLOps | GenAI (Relocation provided)",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2025-09-11T12:23:41Z",
+    "apply_url": "https://jobs.eu.lever.co/wypoon/aa414308-a028-4174-a649-af7f1370ea01/apply"
+  },
+  {
     "company": "PwC (Nonpublic Postings)",
     "title": "Advisory Graduate Programme 2023/2024",
     "location": "Dublin | Cork",
@@ -1417,6 +1175,17 @@
     "workplace_type": "unknown",
     "posted_at": "2023-03-22T00:00:00Z",
     "apply_url": "https://pwc.wd3.myworkdayjobs.com/nonpublic_postings/job/Dublin/Advisory-Graduate-Programme-2023-2024_283320WD-1"
+  },
+  {
+    "company": "MobSquad",
+    "title": "Machine Learning Engineer",
+    "location": "Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2020-06-02T23:38:41Z",
+    "apply_url": "https://mobsquad.io/join-team/?gh_jid=4095824002"
   },
   {
     "company": "PwC (Nonpublic Postings)",
@@ -1483,6 +1252,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careersdeltacapita.recruitee.com/o/emea-business-analyst-senior-consultant/c/new"
+  },
+  {
+    "company": "Huawei Technologies Canada Co., Ltd.",
+    "title": "Co-op Engineer - Machine Learning and AI Infrastructure",
+    "location": "Markham, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://huaweicanada.recruitee.com/o/co-op-engineer-machine-learning-and-ai-infrastructure/c/new"
   },
   {
     "company": "Identity Digital",
@@ -1582,17 +1362,6 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://jobs.netapp.com/job/San-Jose-NetApp-Emerging-Talent-Entry-Level-Software-Engineer-%28Systems%29-CA-95128/1451950100/"
-  },
-  {
-    "company": "Optics11",
-    "title": "Partial Discharge Data Scientist",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://optics11.recruitee.com/o/partial-discharge-data-scientist/c/new"
   },
   {
     "company": "TikTok",
