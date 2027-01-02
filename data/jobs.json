@@ -99,6 +99,17 @@
     "apply_url": "https://jobs.ashbyhq.com/fal-ai/acdc7a13-1b96-4b7c-9764-22b3c14e5014/application"
   },
   {
+    "company": "Clientserver Tech Systems",
+    "title": "software developer",
+    "location": "Calgary (AB)",
+    "country": "CA",
+    "salary": "$54 hourly",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "apply_url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923728"
+  },
+  {
     "company": "Motorola Solutions",
     "title": "Entry level software engineer",
     "location": "United States",
@@ -119,6 +130,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-08T09:59:13Z",
     "apply_url": "https://jobs.ashbyhq.com/Infinite%20Lambda/edfa76cd-92f3-44ee-84a2-7e3eba52cd93/application"
+  },
+  {
+    "company": "Novarc Technologies",
+    "title": "Intermediate Software Developer",
+    "location": "Burnaby, BC, CA",
+    "country": "CA",
+    "salary": "CAD 105,000–140,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T04:28:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d355e8f6-9a6c-48a9-b7ba-45a41dc5daad&ccId=9200648065638_2&lang=en_CA&jobId=9201887118451_2&source=CC2"
   },
   {
     "company": "Global Information Technology",
@@ -143,6 +165,17 @@
     "apply_url": "https://auxhealth.applytojob.com/apply/jobs/details/KYy05iQVBI"
   },
   {
+    "company": "Blueberk",
+    "title": "Junior AI Software Developer & Mendix Consultant (w/m/d)",
+    "location": "Munich, Germany",
+    "country": "DE",
+    "salary": "EUR 60,000–60,001/year",
+    "visa_status": "statutory_eligible",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-01T23:09:18Z",
+    "apply_url": "https://join.com/companies/blueberk/jobs/17046699-junior-ai-software-developer-und-mendix-consultant-w-m-d"
+  },
+  {
     "company": "Beamery",
     "title": "Data Scientist",
     "location": "London, UK",
@@ -163,6 +196,28 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-01T08:55:29Z",
     "apply_url": "https://jobs.ashbyhq.com/lawhive/8eb5a0ba-6477-45ff-af70-d254b6dbabbe/application"
+  },
+  {
+    "company": "VSolvit",
+    "title": "FULL STACK SOFTWARE DEVELOPER",
+    "location": "VS CA NORCO, Norco, CA, US; CA-REMOTE, US",
+    "country": "US",
+    "salary": "USD 105,000–165,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-01T01:13:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&lang=en_US&jobId=9205702556348_1&source=CC2"
+  },
+  {
+    "company": "Wealthsimple Technologies",
+    "title": "Senior Software Developer, Agentic Acceleration",
+    "location": "Remote (Canada)",
+    "country": "CA",
+    "salary": "CAD 154,400–193,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-30T19:41:15Z",
+    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/e9261541-3693-42f6-a3cf-8c6ce0317f0b/application"
   },
   {
     "company": "Safestore",
@@ -187,6 +242,17 @@
     "apply_url": "https://jobs.ashbyhq.com/wealthsimple/5ad17d9a-fb95-4978-a26f-8382e5a4a892/application"
   },
   {
+    "company": "Unissant",
+    "title": "Web Software Developer",
+    "location": "Washington, D.C., USA, 20171",
+    "country": "US",
+    "salary": "USD 113,000–138,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-13T00:00:00Z",
+    "apply_url": "https://unissant.applicantpro.com/jobs/4274981"
+  },
+  {
     "company": "fispan",
     "title": "Product (UX/UI) Designer",
     "location": "Vancouver, British Columbia, Canada",
@@ -207,6 +273,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-06T00:00:00Z",
     "apply_url": "https://eaiti.applytojob.com/apply/jobs/details/9fZhMKFkIW"
+  },
+  {
+    "company": "VivSoft Technologies",
+    "title": "Junior Software Developer",
+    "location": "Remote",
+    "country": "US",
+    "salary": "USD 70,000–80,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-05T00:00:00Z",
+    "apply_url": "https://vivsofttechnologiesfa.applytojob.com/apply/jobs/details/LGybK13SLM"
   },
   {
     "company": "OpenArt AI",
@@ -264,6 +341,17 @@
     "apply_url": "https://ats.rippling.com/artemis-careers/jobs/d40c6d78-17dd-4c40-bb94-03c446dee6d9"
   },
   {
+    "company": "Wealthsimple Technologies",
+    "title": "Senior Software Developer, Family Products",
+    "location": "Remote (Canada)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-29T16:58:13Z",
+    "apply_url": "https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225/application"
+  },
+  {
     "company": "Funding Circle",
     "title": "Junior Capital Markets Operations Analyst",
     "location": "London",
@@ -284,6 +372,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-29T00:00:00Z",
     "apply_url": "https://jobs.smartrecruiters.com/AbanoHealthcare/6000000001675122"
+  },
+  {
+    "company": "Derex Technologies Inc",
+    "title": "SAP CRM Functional Analyst (CRM FA)",
+    "location": "Santa Clara, CA, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-28T15:40:43Z",
+    "apply_url": "https://jobs.smartrecruiters.com/derextechnologiesinc/744000169134779"
   },
   {
     "company": "Landal GreenParks",
@@ -339,6 +438,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-24T08:25:26Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/5088532101"
+  },
+  {
+    "company": "CACI Ltd",
+    "title": "Junior Software Architect",
+    "location": "Bristol, England, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T01:00:00Z",
+    "apply_url": "https://jobs.dayforcehcm.com/en-GB/caciltd/CANDIDATEPORTAL/jobs/3347/apply"
   },
   {
     "company": "AstraZeneca",
@@ -473,6 +583,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/MedHealth3/744000168631069-graduate-program-rehabilitation-consultant-occupational-therapist-or-exercise-physiologist?oga=true"
   },
   {
+    "company": "MongoDB",
+    "title": "Software Engineer 3, Search Developer and Agentic Experience",
+    "location": "Dublin, Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T10:52:21Z",
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8306658"
+  },
+  {
     "company": "Vodafone",
     "title": "VodafoneThree 2027 Level 6 Data Scientist Apprenticeship",
     "location": "GB",
@@ -506,17 +627,6 @@
     "apply_url": "https://careers.energyaspects.com/en/postings/4749d984-78fc-4e40-b562-724e8b559b06"
   },
   {
-    "company": "Portsmouth Hospitals University NHS Trust",
-    "title": "Service Desk Analyst",
-    "location": "Portsmouth, England, gb",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-21T10:16:52Z",
-    "apply_url": "https://jobs.smartrecruiters.com/PortsmouthHospitalsUniversityNHSTrust/744000168197004-service-desk-analyst?oga=true"
-  },
-  {
     "company": "Vattenfall",
     "title": "Strategy Analyst",
     "location": "Amsterdam, NH, nl",
@@ -526,6 +636,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-21T07:48:03Z",
     "apply_url": "https://jobs.smartrecruiters.com/Vattenfall/744000168172899-strategy-analyst?oga=true"
+  },
+  {
+    "company": "EDC Engineering Design Consultants LTD.",
+    "title": "Junior AI Developer",
+    "location": "Any Ireland or UK Office,, Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-21T00:00:00Z",
+    "apply_url": "https://edcengineering.bamboohr.com/careers/147"
   },
   {
     "company": "Illinois Tool Works",
@@ -605,6 +726,17 @@
     "apply_url": "https://wellfound.com/jobs/5375029-junior-data-scientist"
   },
   {
+    "company": "PRECISE SOFTWARE SOLUTIONS INCORPORATED",
+    "title": "Junior Software Developer",
+    "location": "Rockville, MD, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T16:34:06Z",
+    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4349407"
+  },
+  {
     "company": "Nesta",
     "title": "Senior Analyst - A Fairer Start",
     "location": "London, Blackfriars",
@@ -638,6 +770,17 @@
     "apply_url": "https://jobs.lever.co/kasada/19ead0a4-0e1c-4fd4-ab03-dbb758acd058/apply"
   },
   {
+    "company": "SMS group",
+    "title": "Intern - Software Developer",
+    "location": "Pittsburgh, PA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T03:34:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&ccId=19000101_000001&lang=en_US&jobId=9201077083372_131&source=CC2"
+  },
+  {
     "company": "Royal Bank of Canada",
     "title": "2027 CFO, Summer AI & Data Scientist Intern (12 Months)",
     "location": "TORONTO, Ontario, Canada",
@@ -647,6 +790,28 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-17T00:00:00Z",
     "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194718"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "title": "2027 Summer Capital Markets QTS, Software Developer (Montreal), 4 Months",
+    "location": "MONTRÉAL, Quebec, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000195042"
+  },
+  {
+    "company": "Smartodds",
+    "title": "Junior / Mid-level Quant Developer - Quant Research & Execution",
+    "location": "London, Greater London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://smartodds.applytojob.com/apply/jobs/details/8PrM0z30YJ"
   },
   {
     "company": "Replimune",
@@ -669,6 +834,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-16T16:00:00Z",
     "apply_url": "https://secure.dc4.pageuppeople.com/apply/884/gateway/default.aspx?c=apply&lJobID=561184&lJobSourceTypeID=796&sLanguage=en-us"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "title": "2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax",
+    "location": "BEDFORD, Nova Scotia, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T00:00:00Z",
+    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000195037"
   },
   {
     "company": "Royal Bank of Canada",
@@ -759,28 +935,6 @@
     "apply_url": "https://careers.brp.com/global/en/job/37487"
   },
   {
-    "company": "Royal Bank of Canada",
-    "title": "2027 Summer - CDO, Product Management Analyst Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194773"
-  },
-  {
-    "company": "Royal Bank of Canada",
-    "title": "2027 Summer - ECCO, Data Scientist Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "apply_url": "https://jobs.rbc.com/ca/en/job/R-0000194133"
-  },
-  {
     "company": "DeVry Greenhouses",
     "title": "Junior Data Analyst",
     "location": "Chilliwack, Canada",
@@ -790,17 +944,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-11T17:26:53Z",
     "apply_url": "https://careers.devrygreenhouses.com/jobs/758088-junior-data-analyst"
-  },
-  {
-    "company": "Sylvera",
-    "title": "Carbon Analyst",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-11T17:11:25Z",
-    "apply_url": "https://jobs.ashbyhq.com/sylvera/c13b52bb-4162-4d30-b233-487abdb08944/application"
   },
   {
     "company": "The MISSION Group",
@@ -880,6 +1023,17 @@
     "apply_url": "https://uwaterloo.wd3.myworkdayjobs.com/CUPE_5524/job/Waterloo-Ontario-Canada/Graduate-Research-Assistant---Data-Analyst_2026-04641"
   },
   {
+    "company": "Mountain Warehouse",
+    "title": "Software Developer – Year in Industry Placement Year 2027/28",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-09T10:17:27Z",
+    "apply_url": "https://careers.mountaingroup.com/en/postings/c249641f-e661-4f8e-ac4a-159b02c8c648"
+  },
+  {
     "company": "CarParts.com",
     "title": "Data Scientist",
     "location": "Long Beach, CA, US",
@@ -902,6 +1056,17 @@
     "apply_url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86083"
   },
   {
+    "company": "River Learning Trust",
+    "title": "RLT Junior Software Developer (Fixed-Term, Optional Apprenticeship)",
+    "location": "Oxford",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-09T00:00:00Z",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/rlt-junior-software-developer-fixed-term-optional-apprenticeship"
+  },
+  {
     "company": "Atlassian",
     "title": "Principal Product Designer, Service Collection",
     "location": "AU-Sydney",
@@ -911,6 +1076,39 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-08T17:30:00Z",
     "apply_url": "https://careers-australia-atlassian.icims.com/jobs/27427/principal-product-designer%2c-service-collection/job?in_iframe=1"
+  },
+  {
+    "company": "Global Information Technology",
+    "title": "Software Solutions Architect - Senior Java Developer",
+    "location": "Lansing, MI 48908, USA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T00:00:00Z",
+    "apply_url": "https://globalinformation.applicantpro.com/jobs/4300023"
+  },
+  {
+    "company": "Hometree Marketplace Limited",
+    "title": "Junior Full Stack Developer",
+    "location": "London, England, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-07T11:15:57Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/hometreemarketplacelimited/jobs/5059884101"
+  },
+  {
+    "company": "Leidos",
+    "title": "Junior Software Developer",
+    "location": "Huntsville, AL",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-07T00:00:00Z",
+    "apply_url": "https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Junior-Software-Developer_R-00193099"
   },
   {
     "company": "Toyota Connected Europe",
@@ -979,6 +1177,17 @@
     "apply_url": "https://oxfordbiotherapeutics.bamboohr.com/careers/93"
   },
   {
+    "company": "Experian",
+    "title": "Software Developer in Test (SDET)",
+    "location": "Nottingham, gb",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-25T10:13:58Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Experian/744000163645044-software-developer-in-test-sdet-?oga=true"
+  },
+  {
     "company": "Great Plains Manufacturing",
     "title": "Product Designer",
     "location": "Salina, KS, US",
@@ -999,6 +1208,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-23T00:00:00Z",
     "apply_url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15243"
+  },
+  {
+    "company": "Ministry Brands",
+    "title": "Senior Software Developer - eCommerce",
+    "location": "Galway, Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-20T00:00:00Z",
+    "apply_url": "https://ministrybrands.wd1.myworkdayjobs.com/Ministry_Brands/job/Galway-Ireland/Senior-Software-Developer---eCommerce-_R883"
   },
   {
     "company": "Formlabs",
@@ -1056,6 +1276,17 @@
     "apply_url": "https://netapp.eightfold.ai/careers/job/45577128"
   },
   {
+    "company": "Gastronomous Technologies Inc.",
+    "title": "Robotics Software Developer (Embedded)",
+    "location": "Oakville, ON",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-17T16:08:03Z",
+    "apply_url": "https://gastronomous-technologies-inc.breezy.hr/p/1795caadab27-robotics-software-developer-embedded"
+  },
+  {
     "company": "Doctify",
     "title": "Senior Product Designer",
     "location": "London",
@@ -1087,6 +1318,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-14T00:00:00Z",
     "apply_url": "https://spgi.wd5.myworkdayjobs.com/en-us/SPGI_Careers/job/London-UK/Analyst--Product-Management---Development_332348-1/apply"
+  },
+  {
+    "company": "Nokia",
+    "title": "Software Automation Developer",
+    "location": "Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-11T00:00:00Z",
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41788"
   },
   {
     "company": "PwC (Nonpublic Postings)",
@@ -1144,6 +1386,50 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9b5572-11d3-4da0-8092-712e81e614b9&ccId=19000101_000001&lang=en_US&jobId=9201620584357_1&source=CC2"
   },
   {
+    "company": "OSEDEA",
+    "title": "Senior Software Developer, DevOps & Infrastructure",
+    "location": "Montreal (EN)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-01T18:45:22Z",
+    "apply_url": "https://jobs.lever.co/osedea/369df2f5-a168-445e-aff5-e1c42d074a4f/apply"
+  },
+  {
+    "company": "OSEDEA",
+    "title": "Senior Software Developer",
+    "location": "Montréal (FR)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-01T18:44:04Z",
+    "apply_url": "https://jobs.lever.co/osedea/51a73f77-98f0-498f-bce0-9a9521422233/apply"
+  },
+  {
+    "company": "OSEDEA",
+    "title": "Lead Software Developer",
+    "location": "Montreal (EN)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-01T18:43:27Z",
+    "apply_url": "https://jobs.lever.co/osedea/ee019137-0877-444a-9531-832f859e49ec/apply"
+  },
+  {
+    "company": "Tempo",
+    "title": "Staff Software Developer",
+    "location": "Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-28T22:56:04Z",
+    "apply_url": "https://jobs.ashbyhq.com/tempo-io/03484eb6-f492-4114-9e37-6fa93372b173/application"
+  },
+  {
     "company": "Liberis Ltd",
     "title": "Junior Data Scientist",
     "location": "London, England, United Kingdom",
@@ -1175,6 +1461,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-10-19T15:44:01Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5015879101"
+  },
+  {
+    "company": "Medpace, Inc.",
+    "title": "Entry-Level Financial Analyst - Revenue",
+    "location": "United States-OH-Cincinnati | United States-OH-Cincinnati",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-19T14:24:00Z",
+    "apply_url": "https://uscareers-medpace.icims.com/jobs/12954/entry-level-financial-analyst---revenue/job?hub=6&in_iframe=1"
   },
   {
     "company": "Beamery",
@@ -1298,6 +1595,28 @@
     "apply_url": "https://qualcomm.eightfold.ai/careers/job/446718120116"
   },
   {
+    "company": "AddSecure",
+    "title": "Junior Software Developer working on Embedded Linux products",
+    "location": "Reading, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-24T09:32:06Z",
+    "apply_url": "https://career.addsecure.com/jobs/8447809-junior-software-developer-working-on-embedded-linux-products"
+  },
+  {
+    "company": "Options Technology",
+    "title": "C++ Software Developer",
+    "location": "Cambridge",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-09-22T13:27:44Z",
+    "apply_url": "https://jobs.ashbyhq.com/options-it/74e9993d-65d5-402e-81e2-f2bd94fb4af0/application"
+  },
+  {
     "company": "Qualcomm",
     "title": "Entry level & Senior Software Engineer, Core AI Software (Onsite)",
     "location": "San Diego, CA, US",
@@ -1320,6 +1639,17 @@
     "apply_url": "https://qualcomm.eightfold.ai/careers/job/446717859953"
   },
   {
+    "company": "Fospha",
+    "title": "Junior Software Engineer",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-16T14:23:28Z",
+    "apply_url": "https://job-boards.greenhouse.io/fosphamarketing/jobs/8207846"
+  },
+  {
     "company": "InPost UK",
     "title": "Graduate - Finance Business Analyst (Edinburgh)",
     "location": "Edinburgh, United Kingdom",
@@ -1340,6 +1670,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-08-18T11:59:02Z",
     "apply_url": "https://careers.umms.org/us/en/job/P-107425"
+  },
+  {
+    "company": "WeTravel",
+    "title": "Senior Software Engineer, Developer Experience (Platform Team)",
+    "location": "Amsterdam",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-08-18T07:20:54Z",
+    "apply_url": "https://jobs.ashbyhq.com/wetravel/da929e4f-e4ab-411a-bb83-5d7cf45748db/application"
   },
   {
     "company": "Moffatt & Nichol",
@@ -1384,6 +1725,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-05-12T14:49:43Z",
     "apply_url": "https://jobs.lever.co/osedea/b6c554bb-e73d-4140-bfda-4a313a2ebe1f/apply"
+  },
+  {
+    "company": "Optiver",
+    "title": "Expressions of Interest - Graduate Software Developer 2027",
+    "location": "Sydney, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-03-06T01:07:20Z",
+    "apply_url": "https://www.optiver.com/join-us/jobs/8450243002/?gh_jid=8450243002"
   },
   {
     "company": "PwC (Nonpublic Postings)",
@@ -1474,6 +1826,28 @@
     "apply_url": "https://careersdeltacapita.recruitee.com/o/emea-business-analyst-senior-consultant/c/new"
   },
   {
+    "company": "Huawei Technologies Canada Co., Ltd.",
+    "title": "AI Software Developer - Smart Grid",
+    "location": "Montréal , Quebec, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://huaweicanada.recruitee.com/o/ai-software-developer-smart-grid/c/new"
+  },
+  {
+    "company": "Huawei Technologies Canada Co., Ltd.",
+    "title": "Senior Software Developer – Big Data (C++/Rust)",
+    "location": "Markham, Ontario, Canada",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://huaweicanada.recruitee.com/o/senior-software-developer-big-data-crust/c/new"
+  },
+  {
     "company": "Identity Digital",
     "title": "Software Engineer I (entry level)",
     "location": "Bellevue, WA, US",
@@ -1516,6 +1890,17 @@
     "workplace_type": "unknown",
     "posted_at": null,
     "apply_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Entry-Level-Voice-Data-Security-VDS-Engineer/46397"
+  },
+  {
+    "company": "Jacobs",
+    "title": "Junior Software Developer",
+    "location": "Herndon, Virginia, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Junior-Software-Developer/44539"
   },
   {
     "company": "Macintyre Hudson LLP",
